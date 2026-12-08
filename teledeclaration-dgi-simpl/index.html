@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Télédéclaration DGI SIMPL : générer le fichier XML EDI depuis Excel | TASRIHI</title>
+<meta name="description" content="TASRIHI génère depuis Excel les fichiers XML EDI pour SIMPL (DGI Maroc) : relevé de déductions TVA, retenue à la source, traitements et salaires IR, liasse fiscale IS, délais de paiement loi 69-21. Contrôles automatiques, 100 % local.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/teledeclaration-dgi-simpl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:title" content="Télédéclaration DGI SIMPL : générer le fichier XML EDI depuis Excel | TASRIHI">
+<meta property="og:description" content="TASRIHI génère depuis Excel les fichiers XML EDI pour SIMPL (DGI Maroc) : relevé de déductions TVA, retenue à la source, traitements et salaires IR, liasse fiscale IS, délais de paiement loi 69-21. Contrôles automatiques, 100 % local.">
+<meta property="og:url" content="https://madanijalal.github.io/teledeclaration-dgi-simpl/">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%2322c55e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 8 18 36h12l-4 20 20-30H34z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://madanijalal.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Télédéclaration DGI SIMPL", "item": "https://madanijalal.github.io/teledeclaration-dgi-simpl/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment générer le fichier XML pour la télédéclaration DGI SIMPL ?", "acceptedAnswer": {"@type": "Answer", "text": "Avec TASRIHI, vous remplissez un modèle Excel, l'application contrôle les données puis génère le fichier XML EDI dans un ZIP prêt à être déposé sur SIMPL."}}, {"@type": "Question", "name": "Quelles déclarations TASRIHI prend-il en charge ?", "acceptedAnswer": {"@type": "Answer", "text": "Relevé des déductions TVA, retenue à la source TVA, traitements et salaires (IR), liasse fiscale IS modèle normal, délais de paiement loi 69-21, ainsi que DRVT, non-résidents, PPRF, PAPSRA et ventes par client."}}, {"@type": "Question", "name": "Les fichiers sont-ils conformes aux schémas de la DGI ?", "acceptedAnswer": {"@type": "Answer", "text": "Les fichiers sont produits à partir des annexes EDI officielles et validés contre les schémas XSD publiés lorsqu'ils existent, ou comparés aux exemples officiels sinon."}}, {"@type": "Question", "name": "Mes données sont-elles envoyées sur internet ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. TASRIHI fonctionne entièrement sur votre ordinateur : aucune donnée ne quitte le poste."}}, {"@type": "Question", "name": "TASRIHI convient-il aux fiduciaires ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, les contrôles sont mémorisés par société et par exercice, ce qui permet de suivre plusieurs dossiers."}}]}, {"@type": "SoftwareApplication", "name": "TASRIHI", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows", "description": "Génération des fichiers XML EDI pour les télédéclarations DGI SIMPL depuis Excel.", "author": {"@type": "Person", "name": "Jalal Madani", "url": "https://madanijalal.github.io/"}, "url": "https://madanijalal.github.io/teledeclaration-dgi-simpl/"}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="Jalal Madani — accueil"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M36 8 18 36h12l-4 20 20-30H34z" fill="#fff"/></svg><span>Jalal Madani<small>Logiciels de gestion</small></span></a>
+  <ul>
+    <li><a href="/#logiciels">Logiciels</a></li>
+    <li><a href="/application-sur-mesure-maroc/">Sur mesure</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">WhatsApp</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <div class="crumbs"><a href="/">Accueil</a> › Télédéclaration DGI SIMPL</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">TASRIHI · Télédéclarations DGI</div>
+    <h1 class="reveal">Générez vos fichiers XML <span class="grad">SIMPL de la DGI</span> depuis Excel</h1>
+    <p class="lead reveal">TASRIHI transforme vos modèles Excel en fichiers XML EDI prêts à déposer sur les téléservices SIMPL : TVA, IR, IS et délais de paiement, avec des contrôles automatiques avant le dépôt.</p>
+    <div class="btns reveal">
+      <a class="btn wa" href="https://wa.me/212716810358" target="_blank" rel="noopener">💬 Demander une démo sur WhatsApp</a>
+      <a class="btn" href="mailto:madanijalal2004@gmail.com">✉️ Email</a>
+    </div>
+  </div>
+</header>
+<section><div class="wrap">
+  <h2 class="reveal">Les déclarations prises en charge</h2>
+  <p class="sub reveal">Vous remplissez un modèle Excel, TASRIHI contrôle les données et génère le fichier XML EDI à déposer sur SIMPL.</p>
+  <div class="tablewrap reveal"><table>
+    <tr><th>Déclaration</th><th>Fichier généré</th><th>Conformité</th></tr>
+    <tr><td><b>Relevé des déductions TVA</b></td><td>DeclarationReleveDeduction</td><td>Conforme au cahier SIMPL-TVA</td></tr>
+    <tr><td><b>Retenue à la source TVA (RDRS)</b></td><td>DeclarationReleveRetenueSource</td><td>Valide XSD RDRS (SIMPL-TVA)</td></tr>
+    <tr><td><b>Traitements et salaires – IR (9421)</b></td><td>TraitementEtSalaire</td><td>Conforme à l'exemple officiel DTS</td></tr>
+    <tr><td><b>Liasse fiscale IS (modèle normal)</b></td><td>Liasse</td><td>Valide XSD liasse modèle normal</td></tr>
+    <tr><td><b>Délais de paiement (loi 69-21)</b></td><td>DeclarationDelaiPaiement</td><td>Selon l'annexe et l'exemple officiels, avec calcul des retards et de l'amende estimée</td></tr>
+    <tr><td><b>Autres déclarations IS</b> (DRVT, non-résidents, PPRF, PAPSRA, ventes par client)</td><td>Déclarations SIMPL-IS correspondantes</td><td>Valides XSD 2026</td></tr>
+  </table></div>
+</div></section>
+<section class="alt"><div class="wrap">
+  <h2 class="reveal">Des contrôles avant le dépôt</h2>
+  <div class="grid">
+    <div class="card reveal"><div class="ico">🟥</div><h3>Erreurs bloquantes</h3><p>Cellule obligatoire vide, ligne en double, paiement ou facture postérieur à la période (art. 101 CGI), salarié déclaré deux fois, net imposable supérieur au brut, exercice IS de plus de 12 mois.</p></div>
+    <div class="card reveal"><div class="ico">🟪</div><h3>Avertissements</h3><p>ICE incorrect, paiement partiel, avoirs, espèces au-delà de 5 000 DH par jour et par fournisseur (art. 106), délai de déduction dépassé, TTC ≠ HT + TVA, IR différent du barème, frais professionnels au-delà du maximum.</p></div>
+    <div class="card reveal"><div class="ico">🔁</div><h3>Contrôles croisés</h3><p>Comparaison entre déclarations et liasse : masse salariale, chiffre d'affaires, honoraires, TVA récupérable, et évolution par rapport à N-1.</p></div>
+    <div class="card reveal"><div class="ico">👥</div><h3>Fournisseurs en double</h3><p>Même IF avec un autre nom, même nom avec un autre IF, même ICE avec un autre IF.</p></div>
+    <div class="card reveal"><div class="ico">🔔</div><h3>Rappels d'échéances</h3><p>Prochaines dates limites et notification Windows à J-7.</p></div>
+    <div class="card reveal"><div class="ico">🔒</div><h3>100 % local</h3><p>Aucune donnée ne quitte votre poste.</p></div>
+  </div>
+</div></section>
+<section><div class="wrap" style="max-width:860px">
+  <h2 class="reveal">Comment ça marche</h2>
+  <div class="steps">
+    <div class="reveal"><b>Créez ou importez votre fichier Excel</b><span>TASRIHI fournit le modèle de chaque déclaration.</span></div>
+    <div class="reveal"><b>Corrigez les cellules signalées</b><span>Rouge : bloquant. Rose : à vérifier.</span></div>
+    <div class="reveal"><b>Générez le fichier EDI</b><span>Le XML est produit dans une archive ZIP, prête à déposer sur SIMPL, et conservé dans l'historique.</span></div>
+  </div>
+</div></section>
+<section class="alt"><div class="wrap" style="max-width:860px">
+  <h2 class="reveal">Questions fréquentes</h2>
+  <div style="height:14px"></div>
+  <details class="reveal"><summary>Comment générer le fichier XML pour la télédéclaration DGI SIMPL ?</summary><p>Avec TASRIHI, vous remplissez un modèle Excel, l'application contrôle les données puis génère le fichier XML EDI dans un ZIP prêt à être déposé sur SIMPL.</p></details>
+  <details class="reveal"><summary>Quelles déclarations TASRIHI prend-il en charge ?</summary><p>Relevé des déductions TVA, retenue à la source TVA, traitements et salaires (IR), liasse fiscale IS modèle normal, délais de paiement loi 69-21, ainsi que DRVT, non-résidents, PPRF, PAPSRA et ventes par client.</p></details>
+  <details class="reveal"><summary>Les fichiers sont-ils conformes aux schémas de la DGI ?</summary><p>Les fichiers sont produits à partir des annexes EDI officielles et validés contre les schémas XSD publiés lorsqu'ils existent, ou comparés aux exemples officiels sinon.</p></details>
+  <details class="reveal"><summary>Mes données sont-elles envoyées sur internet ?</summary><p>Non. TASRIHI fonctionne entièrement sur votre ordinateur : aucune donnée ne quitte le poste.</p></details>
+  <details class="reveal"><summary>TASRIHI convient-il aux fiduciaires ?</summary><p>Oui, les contrôles sont mémorisés par société et par exercice, ce qui permet de suivre plusieurs dossiers.</p></details>
+</div></section>
+<section><div class="wrap">
+  <div class="cta-box reveal">
+    <h2>Parlons de votre besoin</h2>
+    <p>Réponse rapide sur WhatsApp, en darija ou en français.</p>
+    <div class="btns"><a class="btn wa" href="https://wa.me/212716810358" target="_blank" rel="noopener">💬 WhatsApp +212 716 810 358</a><a class="btn" href="mailto:madanijalal2004@gmail.com">✉️ madanijalal2004@gmail.com</a></div>
+  </div>
+  <div style="height:36px"></div>
+  <h3>Voir aussi</h3>
+  <div class="related"><a href="/application-sur-mesure-maroc/">Application sur mesure</a><a href="/logiciel-paie-maroc/">Logiciel de paie Maroc</a><a href="https://fastcom.site/logiciel-gestion-commerciale-maroc/">Logiciel de gestion commerciale</a><a href="https://fastcheque.site/">Logiciel d'impression de chèques</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/">Jalal Madani</a> · Logiciels de gestion pour entreprises marocaines · Meknès, Maroc</div></footer>
+<a class="wa-float" href="https://wa.me/212716810358" target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp"><svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg></a>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>
