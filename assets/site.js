@@ -18,3 +18,4 @@ typed.textContent=words[wi].slice(0,Math.max(ci,0));setTimeout(tick,del?40:85);}
 setTimeout(tick,2200);}
 document.querySelectorAll('.card').forEach(function(c){c.addEventListener('mousemove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--x',(ev.clientX-r.left)+'px');c.style.setProperty('--y',(ev.clientY-r.top)+'px');});});
 })();
+(function(){var tabs=document.querySelectorAll('.tabs button');tabs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');tabs.forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b?'true':'false');});document.querySelectorAll('.pc').forEach(function(c){var s=f==='all'||c.getAttribute('data-cat')===f;c.classList.toggle('hide',!s);if(s)c.classList.add('in');});});});})();
