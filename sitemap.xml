@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://madanijalal.github.io/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
 <url><loc>https://madanijalal.github.io/ar/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-gestion-commerciale-maroc/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-caisse-maroc/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-impression-cheque-maroc/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-gestion-stock-maroc/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-gestion-atelier-reparation/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-gestion-budget-maroc/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://madanijalal.github.io/application-sur-mesure-maroc/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://madanijalal.github.io/logiciel-paie-maroc/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://madanijalal.github.io/teledeclaration-dgi-simpl/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://madanijalal.github.io/logiciel-paie-maroc/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://madanijalal.github.io/teledeclaration-dgi-simpl/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://madanijalal.github.io/blog/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://madanijalal.github.io/ar/blog/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://madanijalal.github.io/blog/logiciel-gestion-commerciale-maroc-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
