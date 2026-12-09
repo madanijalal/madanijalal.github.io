@@ -10,7 +10,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Gestion de stock au Maroc : 7 erreurs à éviter → /blog/gestion-de-stock-maroc/
 - [x] Cybersécurité PME au Maroc : se protéger des ransomwares → /blog/cybersecurite-pme-maroc-ransomware/
 - [x] Phishing en entreprise : reconnaître un faux email → /blog/phishing-entreprise-maroc/
-- [ ] Mentions obligatoires d'une facture au Maroc (ICE, IF, RC, patente, TVA) → lien FASTCOM
+- [x] Mentions obligatoires d'une facture au Maroc (ICE, IF, RC, patente, TVA) → lien FASTCOM → /blog/mentions-obligatoires-facture-maroc/ + /ar/blog/bayanat-fatoura-maghrib/
 - [ ] LCN au Maroc : fonctionnement, échéance et suivi des impayés → lien FASTCHEQUE
 - [ ] Mots de passe et double authentification (MFA) dans une PME → cybersécurité
 - [ ] Logiciel de caisse pour magasin au Maroc : ce qu'il doit faire → lien FASTCOM-IPOS
