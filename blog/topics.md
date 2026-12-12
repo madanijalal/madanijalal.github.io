@@ -13,7 +13,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Mentions obligatoires d'une facture au Maroc (ICE, IF, RC, patente, TVA) → lien FASTCOM → /blog/mentions-obligatoires-facture-maroc/ + /ar/blog/bayanat-fatoura-maghrib/
 - [x] LCN au Maroc : fonctionnement, échéance et suivi des impayés → lien FASTCHEQUE → /blog/lcn-maroc-echeance-impayes/ + /ar/blog/kambiyala-lcn-maghrib/
 - [x] Mots de passe et double authentification (MFA) dans une PME → cybersécurité → /blog/mots-de-passe-mfa-pme-maroc/ + /ar/blog/kalimat-sir-mfa-maghrib/
-- [ ] Logiciel de caisse pour magasin au Maroc : ce qu'il doit faire → lien FASTCOM-IPOS
+- [x] Logiciel de caisse pour magasin au Maroc : ce qu'il doit faire → lien FASTCOM-IPOS → /blog/logiciel-caisse-magasin-maroc/ + /ar/blog/barnamaj-caisse-mahal-maghrib/
 - [ ] Délais de paiement loi 69-21 : obligations et déclaration → lien FASTCHEQUE/TASRIHI
 - [ ] Sauvegarder les données de son logiciel de gestion : règle 3-2-1 → cybersécurité + FASTCOM
 - [ ] Excel ou logiciel de gestion commerciale : quand passer le cap ? → lien FASTCOM
