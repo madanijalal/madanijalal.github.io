@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sauvegarder les données de son logiciel de gestion : la règle 3-2-1 | Jalal Madani</title>
+<meta name="description" content="Factures, stock, clients : sauvegardez les données de votre logiciel de gestion avec la règle 3-2-1, testez la restauration et résistez aux ransomwares.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/blog/sauvegarde-donnees-logiciel-gestion-3-2-1/">
+<link rel="alternate" hreflang="fr-MA" href="https://madanijalal.github.io/blog/sauvegarde-donnees-logiciel-gestion-3-2-1/">
+<link rel="alternate" hreflang="ar-MA" href="https://madanijalal.github.io/ar/blog/nuskha-ihtiyatiya-3-2-1/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:title" content="Sauvegarder les données de son logiciel de gestion : la règle 3-2-1">
+<meta property="og:description" content="3 copies, 2 supports, 1 copie hors site : la méthode simple pour ne jamais perdre ses factures, son stock et ses clients.">
+<meta property="og:url" content="https://madanijalal.github.io/blog/sauvegarde-donnees-logiciel-gestion-3-2-1/">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://madanijalal.github.io/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://madanijalal.github.io/blog/"},{"@type":"ListItem","position":3,"name":"Sauvegarde 3-2-1 du logiciel de gestion","item":"https://madanijalal.github.io/blog/sauvegarde-donnees-logiciel-gestion-3-2-1/"}]},{"@type":"BlogPosting","headline":"Sauvegarder les données de son logiciel de gestion : la règle 3-2-1","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"fr-MA","author":{"@type":"Person","name":"Jalal Madani","url":"https://madanijalal.github.io/"},"mainEntityOfPage":"https://madanijalal.github.io/blog/sauvegarde-donnees-logiciel-gestion-3-2-1/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Une clé USB branchée en permanence suffit-elle comme sauvegarde ?","acceptedAnswer":{"@type":"Answer","text":"Non. Un support branché en permanence peut être chiffré par un ransomware en même temps que l'ordinateur, ou tomber en panne avec lui. Il faut au moins une copie débranchée ou hors site."}},{"@type":"Question","name":"La synchronisation cloud remplace-t-elle la sauvegarde ?","acceptedAnswer":{"@type":"Answer","text":"Pas complètement. Une synchronisation recopie aussi les erreurs et les suppressions. Elle est utile comme copie hors site, mais il faut garder en plus des versions datées, dont au moins une hors ligne."}},{"@type":"Question","name":"À quelle fréquence tester la restauration ?","acceptedAnswer":{"@type":"Answer","text":"Au minimum une fois par trimestre, et après chaque changement de matériel ou de logiciel. Restaurez sur un autre poste et vérifiez que les dernières factures et le stock sont bien présents."}}]}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="Jalal Madani — accueil"><span>Jalal Madani<small>Logiciels de gestion</small></span></a>
+  <ul>
+    <li><a href="/#logiciels">Logiciels</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/application-sur-mesure-maroc/">Sur mesure</a></li>
+    <li><a href="/ar/blog/nuskha-ihtiyatiya-3-2-1/">العربية</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">WhatsApp</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap" style="max-width:860px">
+    <div class="crumbs"><a href="/">Accueil</a> › <a href="/blog/">Blog</a> › Sauvegarde 3-2-1</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">Cybersécurité · 14 décembre 2026 · Jalal Madani</div>
+    <h1 class="reveal">Sauvegarder les données de son logiciel de gestion : <span class="grad">la règle 3-2-1</span></h1>
+    <p class="lead reveal">Un disque dur qui lâche, un ordinateur volé, un ransomware qui chiffre tout : en quelques minutes, des années de factures, de clients et de stock peuvent disparaître. La bonne nouvelle, c'est qu'une méthode simple, la règle 3-2-1, suffit à protéger l'essentiel. Voici comment l'appliquer concrètement dans un commerce, une PME ou une fiduciaire au Maroc.</p>
+  </div>
+</header>
+<section><div class="wrap" style="max-width:860px">
+
+<h2>Pourquoi les données de gestion sont les plus précieuses</h2>
+<p>Un ordinateur se remplace en une journée. Les données de votre logiciel de gestion commerciale, elles, ne se rachètent pas. On y trouve tout ce qui fait tourner l'entreprise :</p>
+<ul>
+<li><b>Les factures et avoirs</b>, avec leur numérotation continue, que vous devez pouvoir présenter en cas de contrôle fiscal.</li>
+<li><b>Le crédit client</b> : qui vous doit combien, depuis quand. Sans ces données, les relances deviennent impossibles.</li>
+<li><b>Le stock valorisé</b>, les prix d'achat, le coût moyen (CUMP) et l'historique des mouvements.</li>
+<li><b>Les fournisseurs, les achats et les dépenses</b>, indispensables pour la comptabilité et la déclaration de TVA.</li>
+</ul>
+<p>Perdre ces informations, c'est perdre la mémoire de l'entreprise. Et dans la plupart des cas, la perte ne vient pas d'une attaque spectaculaire mais d'un incident banal : disque usé, coupure de courant pendant une écriture, mauvaise manipulation, vol du PC portable.</p>
+
+<h2>La règle 3-2-1 expliquée simplement</h2>
+<p>La règle 3-2-1 est une recommandation classique en informatique, utilisée depuis des années par les administrateurs systèmes. Elle tient en trois chiffres :</p>
+<ul>
+<li><b>3 copies</b> de vos données : l'original sur lequel vous travaillez, plus deux sauvegardes.</li>
+<li><b>2 supports différents</b> : par exemple le disque de l'ordinateur et un disque externe ou un NAS. Si un type de support tombe en panne, l'autre survit.</li>
+<li><b>1 copie hors site</b> : chez vous si l'entreprise est au magasin, dans un autre bureau, ou dans un espace cloud. En cas d'incendie, d'inondation ou de cambriolage, cette copie est intacte.</li>
+</ul>
+<p>Aujourd'hui, on ajoute souvent un complément : au moins une copie <b>hors ligne ou non modifiable</b> (débranchée, ou protégée contre l'effacement). C'est elle qui vous sauve face à un ransomware, car un programme malveillant ne peut pas chiffrer ce qu'il ne voit pas.</p>
+
+<h2>Ce qu'il faut sauvegarder exactement</h2>
+<p>Beaucoup d'entreprises pensent sauvegarder « le logiciel » alors qu'elles copient seulement le raccourci du bureau. Ce qui compte, ce sont les <b>données</b> :</p>
+<ol>
+<li>La base de données du logiciel de gestion (le fichier ou le dossier qui contient factures, clients, articles et mouvements). Demandez à votre éditeur où elle se trouve exactement.</li>
+<li>Les documents générés : factures PDF, bons de livraison scannés, contrats.</li>
+<li>Les fichiers Excel annexes, les modèles de documents et les logos.</li>
+<li>Pour un poste serveur en réseau : le dossier partagé où tous les postes enregistrent.</li>
+</ol>
+<p>Une bonne pratique consiste à fermer le logiciel avant la copie, ou à utiliser la fonction de sauvegarde intégrée s'il en propose une, pour éviter de copier une base en cours d'écriture.</p>
+
+<h2>Fréquence et nombre de versions à garder</h2>
+<p>La question à se poser est simple : combien de jours de travail acceptez-vous de ressaisir ? Pour la plupart des commerces, la réponse est « un jour au maximum ». Voici un plan réaliste :</p>
+<div class="tablewrap"><table>
+<tr><th>Copie</th><th>Support</th><th>Fréquence</th><th>Versions conservées</th></tr>
+<tr><td>Copie 1</td><td>Disque externe ou NAS au bureau</td><td>Chaque soir</td><td>Les 7 derniers jours</td></tr>
+<tr><td>Copie 2</td><td>Cloud ou disque emporté hors site</td><td>Chaque semaine (ou chaque soir)</td><td>Les 4 dernières semaines</td></tr>
+<tr><td>Copie hors ligne</td><td>Disque débranché après la copie</td><td>Chaque mois</td><td>Une par mois sur 12 mois</td></tr>
+</table></div>
+<p>Garder plusieurs versions datées est essentiel : si une erreur ou une infection passe inaperçue pendant trois jours, vous devez pouvoir revenir à une version antérieure saine. Une seule copie écrasée chaque soir ne protège pas de ce scénario.</p>
+
+<h2>Le piège : une sauvegarde que le ransomware peut chiffrer</h2>
+<p>Les ransomwares cherchent volontairement les sauvegardes avant de chiffrer. Un disque USB branché en permanence, un lecteur réseau monté sur tous les postes ou un dossier synchronisé seront chiffrés en même temps que vos données. Quelques règles pour l'éviter :</p>
+<ul>
+<li>Débranchez le disque de sauvegarde après chaque copie, ou faites-le tourner entre deux disques.</li>
+<li>Sur un NAS, utilisez un compte dédié à la sauvegarde, avec un mot de passe distinct, et activez les instantanés (snapshots) si l'appareil le permet.</li>
+<li>Pour le cloud, activez la double authentification (MFA) et l'historique des versions.</li>
+<li>Ne donnez pas les droits administrateur aux comptes utilisés au quotidien.</li>
+</ul>
+<p>Ces mesures complètent celles de notre guide sur <a href="/blog/cybersecurite-pme-maroc-ransomware/">la protection contre les ransomwares</a>.</p>
+
+<h2>Tester la restauration : l'étape que tout le monde oublie</h2>
+<p>Une sauvegarde qui n'a jamais été restaurée est une hypothèse, pas une garantie. Fichier corrompu, mauvais dossier copié, disque plein depuis des mois : on le découvre souvent le jour où l'on en a besoin. Planifiez un test simple chaque trimestre :</p>
+<ol>
+<li>Prenez la dernière sauvegarde et restaurez-la sur un autre ordinateur.</li>
+<li>Ouvrez le logiciel et vérifiez que les dernières factures, le stock et les soldes clients sont présents.</li>
+<li>Notez la date du test, la durée de la restauration et les problèmes rencontrés.</li>
+</ol>
+<p>Vous saurez ainsi combien de temps il vous faudrait pour repartir après un incident, et vous aurez déjà la procédure en main.</p>
+
+<h2>FASTCOM et la protection de vos données</h2>
+<p><a href="https://www.fastcom.site/">FASTCOM</a>, le logiciel de gestion commerciale que je développe pour les entreprises marocaines, gère devis, bons de livraison, factures, avoirs, achats, stock au CUMP, crédit client et dépenses. Il existe en version locale, réseau et web, et fonctionne sans internet. La synchronisation cloud permet d'avoir une copie des données en dehors de vos locaux et de consulter vos factures depuis le téléphone : c'est un bon point de départ pour la copie hors site, à compléter par une sauvegarde hors ligne selon la règle 3-2-1. FASTCOM est proposé à partir de 299 DH.</p>
+<p>Côté sécurité, j'ai plus de 21 ans d'expérience en systèmes, réseaux et sécurité (Active Directory, FortiGate, Microsoft 365, sauvegardes). Je propose un <b>diagnostic</b> de votre installation : où sont vos données, ce qui est réellement sauvegardé, si une restauration fonctionne, et les corrections prioritaires. Je propose aussi une sensibilisation de vos équipes au phishing.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/212716810358?text=Bonjour%2C%20je%20veux%20un%20diagnostic%20de%20mes%20sauvegardes" target="_blank" rel="noopener">💬 Demander un diagnostic</a><a class="btn" href="https://www.fastcom.site/">Découvrir FASTCOM</a></div>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Une clé USB branchée en permanence suffit-elle comme sauvegarde ?</summary><p>Non. Un support branché en permanence peut être chiffré par un ransomware en même temps que l'ordinateur, ou tomber en panne avec lui. Il faut au moins une copie débranchée ou hors site.</p></details>
+<details><summary>La synchronisation cloud remplace-t-elle la sauvegarde ?</summary><p>Pas complètement. Une synchronisation recopie aussi les erreurs et les suppressions. Elle est utile comme copie hors site, mais il faut garder en plus des versions datées, dont au moins une hors ligne.</p></details>
+<details><summary>À quelle fréquence tester la restauration ?</summary><p>Au minimum une fois par trimestre, et après chaque changement de matériel ou de logiciel. Restaurez sur un autre poste et vérifiez que les dernières factures et le stock sont bien présents.</p></details>
+
+<div style="height:30px"></div>
+<h3>Voir aussi</h3>
+<div class="related"><a href="/blog/">Tous les articles</a><a href="/blog/cybersecurite-pme-maroc-ransomware/">Se protéger des ransomwares</a><a href="/blog/mots-de-passe-mfa-pme-maroc/">Mots de passe et MFA dans une PME</a><a href="/blog/logiciel-gestion-commerciale-maroc-guide/">Choisir un logiciel de gestion commerciale</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/">Jalal Madani</a> · Logiciels de gestion pour entreprises marocaines · Meknès, Maroc</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>
