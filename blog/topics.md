@@ -18,7 +18,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Sauvegarder les données de son logiciel de gestion : règle 3-2-1 → cybersécurité + FASTCOM → /blog/sauvegarde-donnees-logiciel-gestion-3-2-1/ + /ar/blog/nuskha-ihtiyatiya-3-2-1/
 - [x] Excel ou logiciel de gestion commerciale : quand passer le cap ? → lien FASTCOM → /blog/excel-ou-logiciel-gestion-commerciale/ + /ar/blog/excel-am-barnamaj-tasyir/
 - [x] Chèque sans provision au Maroc : que faire et comment l'éviter → lien FASTCHEQUE → /blog/cheque-sans-provision-maroc/ + /ar/blog/shik-bidun-rasid-maghrib/
-- [ ] Sécuriser le Wi-Fi d'un commerce ou d'un bureau → cybersécurité
+- [x] Sécuriser le Wi-Fi d'un commerce ou d'un bureau → cybersécurité → /blog/securiser-wifi-entreprise-maroc/ + /ar/blog/aman-wifi-mahal-maktab/
 - [ ] Relevé des déductions TVA sur SIMPL : préparer le fichier XML → lien TASRIHI
 - [ ] Facture d'avoir au Maroc : quand et comment l'émettre → lien FASTCOM
 - [ ] Accès à distance sécurisé : VPN plutôt que RDP ouvert → cybersécurité
