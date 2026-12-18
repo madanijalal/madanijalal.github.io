@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relevé des déductions TVA sur SIMPL : préparer le fichier XML | TASRIHI</title>
+<meta name="description" content="Relevé des déductions TVA au Maroc : mentions exigées par l'article 112 du CGI, conditions de paiement, préparation du fichier XML EDI pour SIMPL-TVA.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/blog/releve-deductions-tva-simpl-xml/">
+<link rel="alternate" hreflang="fr-MA" href="https://madanijalal.github.io/blog/releve-deductions-tva-simpl-xml/">
+<link rel="alternate" hreflang="ar-MA" href="https://madanijalal.github.io/ar/blog/kashf-khusum-tva-simpl/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:title" content="Relevé des déductions TVA sur SIMPL : préparer le fichier XML">
+<meta property="og:description" content="Ce que doit contenir le relevé des déductions, les pièges qui font perdre la TVA récupérable et la méthode pour passer d'Excel au fichier XML SIMPL.">
+<meta property="og:url" content="https://madanijalal.github.io/blog/releve-deductions-tva-simpl-xml/">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://madanijalal.github.io/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://madanijalal.github.io/blog/"},{"@type":"ListItem","position":3,"name":"Relevé des déductions TVA sur SIMPL","item":"https://madanijalal.github.io/blog/releve-deductions-tva-simpl-xml/"}]},{"@type":"BlogPosting","headline":"Relevé des déductions TVA sur SIMPL : préparer le fichier XML","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"fr-MA","author":{"@type":"Person","name":"Jalal Madani","url":"https://madanijalal.github.io/"},"mainEntityOfPage":"https://madanijalal.github.io/blog/releve-deductions-tva-simpl-xml/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le relevé des déductions est-il obligatoire ?","acceptedAnswer":{"@type":"Answer","text":"Oui, dès que vous déduisez de la TVA sur vos achats. L'article 112 du CGI prévoit que la déclaration de TVA est accompagnée d'un relevé détaillé des déductions, facture par facture."}},{"@type":"Question","name":"Peut-on saisir le relevé directement sur SIMPL au lieu d'envoyer un fichier XML ?","acceptedAnswer":{"@type":"Answer","text":"SIMPL-TVA propose une saisie en ligne et un dépôt par fichier XML (mode EDI). La saisie convient quand il y a peu de factures ; au-delà de quelques dizaines de lignes, le fichier XML généré depuis Excel ou un logiciel fait gagner du temps et limite les erreurs de frappe."}},{"@type":"Question","name":"Une facture fournisseur payée en espèces est-elle déductible ?","acceptedAnswer":{"@type":"Answer","text":"Selon l'article 106 du CGI, la TVA n'est pas déductible sur les achats de plus de 5 000 DH par jour et par fournisseur, dans la limite de 50 000 DH par mois et par fournisseur, s'ils ne sont pas payés par chèque barré non endossable, effet de commerce, moyen magnétique, virement, procédé électronique ou compensation. Vérifiez la règle en vigueur avec votre comptable."}}]}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="Jalal Madani — accueil"><span>Jalal Madani<small>Logiciels de gestion</small></span></a>
+  <ul>
+    <li><a href="/#logiciels">Logiciels</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/application-sur-mesure-maroc/">Sur mesure</a></li>
+    <li><a href="/ar/blog/kashf-khusum-tva-simpl/">العربية</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">WhatsApp</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap" style="max-width:860px">
+    <div class="crumbs"><a href="/">Accueil</a> › <a href="/blog/">Blog</a> › Relevé des déductions TVA sur SIMPL</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">TASRIHI · 18 décembre 2026 · Jalal Madani</div>
+    <h1 class="reveal">Relevé des déductions TVA sur SIMPL : <span class="grad">préparer le fichier XML</span></h1>
+    <p class="lead reveal">Chaque mois ou chaque trimestre, la même corvée revient : lister toutes les factures d'achat dont on récupère la TVA, les ressaisir sur SIMPL ou fabriquer un fichier XML accepté par la DGI. Une ligne mal remplie, et c'est la déduction qui est contestée. Voici ce que doit contenir le relevé des déductions, les erreurs qui coûtent cher et une méthode simple pour passer d'un tableau Excel à un fichier XML propre.</p>
+  </div>
+</header>
+<section><div class="wrap" style="max-width:860px">
+
+<h2>Le relevé des déductions, c'est quoi exactement ?</h2>
+<p>Quand vous déclarez la TVA, vous indiquez la TVA collectée sur vos ventes et vous en retranchez la TVA payée sur vos achats, vos frais et vos immobilisations. Cette TVA « récupérable » ne se déduit pas sur simple affirmation : l'article 112 du Code général des impôts (CGI) prévoit que la déclaration est <b>accompagnée d'un relevé détaillé des déductions</b>, facture par facture.</p>
+<p>Concrètement, c'est la liste de toutes les factures fournisseurs dont vous déduisez la TVA sur la période. Sur SIMPL-TVA, ce relevé peut être <b>saisi en ligne</b> ou <b>déposé sous forme de fichier XML</b> (mode EDI) respectant le format publié par la DGI. C'est ce relevé que l'administration utilise pour recouper vos déductions avec les déclarations de vos fournisseurs.</p>
+
+<h2>Les informations obligatoires pour chaque facture</h2>
+<p>Selon l'article 112 du CGI, chaque ligne du relevé doit comporter :</p>
+<div class="tablewrap"><table>
+<tr><th>Information</th><th>Conseil pratique</th></tr>
+<tr><td>Référence de la facture</td><td>Le numéro tel qu'il figure sur la facture du fournisseur, pas votre numéro interne.</td></tr>
+<tr><td>Nom et prénom ou raison sociale du fournisseur</td><td>Écrit de la même façon d'un mois à l'autre.</td></tr>
+<tr><td>Identifiant fiscal (IF) du fournisseur</td><td>À relever sur la facture ; une facture sans IF doit être réclamée corrigée.</td></tr>
+<tr><td>Identifiant commun de l'entreprise (ICE)</td><td>15 chiffres ; une erreur d'un chiffre suffit à rendre la ligne invérifiable.</td></tr>
+<tr><td>Désignation des biens, travaux ou services</td><td>Courte mais précise (« carburant véhicule de livraison », « ciment 50 kg »…).</td></tr>
+<tr><td>Montant hors taxe</td><td>Celui de la facture, sans arrondi maison.</td></tr>
+<tr><td>Montant de la TVA figurant sur la facture</td><td>Avec le taux correspondant.</td></tr>
+<tr><td>Mode et références de paiement</td><td>Chèque (numéro), effet, virement (référence), etc., avec la date de paiement.</td></tr>
+</table></div>
+<p>Le fichier XML reprend ces mêmes informations dans des balises définies par le cahier des charges de la DGI. Ce format peut évoluer : téléchargez toujours la version à jour depuis votre espace SIMPL ou le portail tax.gov.ma plutôt que de réutiliser un vieux modèle.</p>
+
+<h2>Paiement : la condition qu'on oublie souvent</h2>
+<p>Au Maroc, le droit à déduction est lié au <b>paiement</b> de la facture : une facture reçue mais pas encore réglée n'a pas sa place dans le relevé du mois. Elle y entrera le mois où vous la payez, partiellement ou en totalité.</p>
+<p>Le mode de paiement compte aussi. L'article 106 du CGI exclut la déduction de la TVA sur les achats dépassant <b>5 000 DH par jour et par fournisseur</b>, dans la limite de <b>50 000 DH par mois et par fournisseur</b>, lorsqu'ils ne sont pas réglés par chèque barré non endossable, effet de commerce, moyen magnétique de paiement, virement bancaire, procédé électronique ou compensation. Les achats d'animaux vivants et de produits agricoles non transformés sont hors de cette règle. Les lois de finances modifient régulièrement ces seuils : faites confirmer la règle applicable par votre comptable ou fiduciaire.</p>
+<p>D'où l'intérêt de bien noter, pour chaque facture, la date et la référence du paiement : c'est ce qui justifie la déduction en cas de contrôle.</p>
+
+<h2>Les erreurs qui font perdre de la TVA</h2>
+<ul>
+<li><b>ICE ou IF erroné</b> : copier-coller depuis un ancien fichier, inverser deux chiffres… La ligne ne se recoupe plus avec la déclaration du fournisseur.</li>
+<li><b>Facture déclarée deux fois</b> : sur deux mois différents, ou une fois au nom du fournisseur et une fois sous un nom abrégé.</li>
+<li><b>Facture non payée</b> incluse trop tôt dans le relevé.</li>
+<li><b>Paiement en espèces</b> au-delà des seuils de l'article 106.</li>
+<li><b>Total du relevé différent</b> du montant de TVA déductible porté sur la déclaration.</li>
+<li><b>Facture non conforme</b> : sans ICE, sans IF ou sans TVA détaillée. Voyez notre guide des <a href="/blog/mentions-obligatoires-facture-maroc/">mentions obligatoires d'une facture au Maroc</a>.</li>
+<li><b>Fichier XML rejeté</b> pour un séparateur décimal, une date au mauvais format ou un caractère spécial dans une désignation.</li>
+</ul>
+
+<h2>Méthode : d'Excel au fichier XML en 6 étapes</h2>
+<ol>
+<li><b>Tenez un registre des achats</b> tout au long du mois, une ligne par facture, avec les colonnes du tableau ci-dessus.</li>
+<li><b>Ajoutez la date et la référence du paiement</b> au moment où vous payez, pas à la fin du trimestre.</li>
+<li><b>Filtrez les factures payées sur la période</b> déclarée : c'est votre relevé.</li>
+<li><b>Contrôlez</b> : ICE à 15 chiffres, IF renseigné, pas de doublon de numéro de facture pour un même fournisseur, total de TVA égal à celui de la déclaration.</li>
+<li><b>Générez le fichier XML</b> au format DGI, avec un outil qui respecte le cahier des charges.</li>
+<li><b>Déposez-le sur SIMPL-TVA</b> avec la déclaration, avant l'échéance, puis gardez l'accusé de dépôt.</li>
+</ol>
+<p>Pour l'échéance : les entreprises dont le chiffre d'affaires taxable de l'année précédente atteint 1 000 000 DH déclarent en principe chaque mois, les autres chaque trimestre (articles 108 à 111 du CGI). En télédéclaration, le dépôt se fait avant la fin du mois qui suit le mois ou le trimestre déclaré. Si votre registre d'achats est encore dans Excel et commence à déborder, lisez aussi <a href="/blog/excel-ou-logiciel-gestion-commerciale/">Excel ou logiciel de gestion commerciale : quand passer le cap ?</a></p>
+
+<h2>TASRIHI : votre fichier XML SIMPL depuis Excel</h2>
+<p>J'ai développé TASRIHI pour les entreprises et les fiduciaires qui préparent leurs déclarations dans Excel et perdent du temps à ressaisir des dizaines de lignes sur SIMPL. Le principe est simple : vous partez de votre fichier Excel, TASRIHI génère le <b>fichier XML EDI</b> prêt à déposer sur le téléservice SIMPL de la DGI.</p>
+<ul>
+<li><b>Moins de ressaisie</b> : vos données restent dans Excel, là où vous les tenez déjà ;</li>
+<li><b>Moins d'erreurs de frappe</b> sur les ICE, IF et montants ;</li>
+<li><b>Utile pour les fiduciaires</b> qui gèrent plusieurs dossiers chaque mois.</li>
+</ul>
+<p>Et pour aller plus loin, <a href="https://www.fastcom.site/">FASTCOM</a> enregistre vos achats, vos dépenses et vos factures fournisseurs au fil de l'eau : votre registre d'achats se construit tout seul.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/212716810358?text=Bonjour%2C%20je%20veux%20une%20d%C3%A9mo%20de%20TASRIHI%20pour%20le%20relev%C3%A9%20des%20d%C3%A9ductions%20TVA" target="_blank" rel="noopener">💬 Demander une démo TASRIHI</a><a class="btn" href="/teledeclaration-dgi-simpl/">Découvrir TASRIHI</a></div>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Le relevé des déductions est-il obligatoire ?</summary><p>Oui, dès que vous déduisez de la TVA sur vos achats. L'article 112 du CGI prévoit que la déclaration de TVA est accompagnée d'un relevé détaillé des déductions, facture par facture.</p></details>
+<details><summary>Peut-on saisir le relevé directement sur SIMPL au lieu d'envoyer un fichier XML ?</summary><p>SIMPL-TVA propose une saisie en ligne et un dépôt par fichier XML (mode EDI). La saisie convient quand il y a peu de factures ; au-delà de quelques dizaines de lignes, le fichier XML généré depuis Excel ou un logiciel fait gagner du temps et limite les erreurs de frappe.</p></details>
+<details><summary>Une facture fournisseur payée en espèces est-elle déductible ?</summary><p>Selon l'article 106 du CGI, la TVA n'est pas déductible sur les achats de plus de 5 000 DH par jour et par fournisseur, dans la limite de 50 000 DH par mois et par fournisseur, s'ils ne sont pas payés par chèque barré non endossable, effet de commerce, moyen magnétique, virement, procédé électronique ou compensation. Vérifiez la règle en vigueur avec votre comptable.</p></details>
+
+<div style="height:30px"></div>
+<h3>Voir aussi</h3>
+<div class="related"><a href="/blog/">Tous les articles</a><a href="/teledeclaration-dgi-simpl/">TASRIHI : télédéclaration DGI SIMPL</a><a href="/blog/mentions-obligatoires-facture-maroc/">Mentions obligatoires d'une facture</a><a href="/blog/loi-69-21-delais-paiement-maroc/">Délais de paiement loi 69-21</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/">Jalal Madani</a> · Logiciels de gestion pour entreprises marocaines · Meknès, Maroc</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>

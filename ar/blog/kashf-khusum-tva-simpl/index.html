@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كشف خصوم الضريبة على القيمة المضافة عبر SIMPL: إعداد ملف XML | TASRIHI</title>
+<meta name="description" content="كشف الخصوم في الضريبة على القيمة المضافة بالمغرب: البيانات التي تفرضها المادة 112، شروط الأداء، وإعداد ملف XML لخدمة SIMPL-TVA.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/ar/blog/kashf-khusum-tva-simpl/">
+<link rel="alternate" hreflang="ar-MA" href="https://madanijalal.github.io/ar/blog/kashf-khusum-tva-simpl/">
+<link rel="alternate" hreflang="fr-MA" href="https://madanijalal.github.io/blog/releve-deductions-tva-simpl-xml/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:title" content="كشف خصوم الضريبة على القيمة المضافة عبر SIMPL: إعداد ملف XML">
+<meta property="og:url" content="https://madanijalal.github.io/ar/blog/kashf-khusum-tva-simpl/">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<style>body{font-family:Cairo,Inter,sans-serif}</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://madanijalal.github.io/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://madanijalal.github.io/ar/blog/"},{"@type":"ListItem","position":3,"name":"كشف خصوم TVA عبر SIMPL","item":"https://madanijalal.github.io/ar/blog/kashf-khusum-tva-simpl/"}]},{"@type":"BlogPosting","headline":"كشف خصوم الضريبة على القيمة المضافة عبر SIMPL: إعداد ملف XML","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"ar-MA","author":{"@type":"Person","name":"Jalal Madani","url":"https://madanijalal.github.io/"},"mainEntityOfPage":"https://madanijalal.github.io/ar/blog/kashf-khusum-tva-simpl/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل كشف الخصوم إلزامي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، كلما خصمت الضريبة على القيمة المضافة المؤداة على مشترياتك. فالمادة 112 من المدونة العامة للضرائب تنص على أن الإقرار يرفق بكشف مفصل للخصوم، فاتورة بفاتورة."}},{"@type":"Question","name":"هل يمكن إدخال الكشف مباشرة في SIMPL بدل إرسال ملف XML؟","acceptedAnswer":{"@type":"Answer","text":"تتيح خدمة SIMPL-TVA الإدخال المباشر عبر الإنترنت أو إيداع ملف XML (نمط EDI). الإدخال اليدوي مناسب عندما تكون الفواتير قليلة، أما مع عشرات الأسطر فملف XML المُعدّ من Excel يوفر الوقت ويقلل الأخطاء."}},{"@type":"Question","name":"هل تُخصم الضريبة على فاتورة مؤداة نقدا؟","acceptedAnswer":{"@type":"Answer","text":"حسب المادة 106 من المدونة العامة للضرائب، لا تُخصم الضريبة على المشتريات التي تتجاوز 5000 درهم في اليوم لكل مورد، في حدود 50000 درهم في الشهر لكل مورد، إذا لم تؤد بشيك مسطر غير قابل للتظهير أو كمبيالة أو وسيلة أداء مغناطيسية أو تحويل بنكي أو وسيلة إلكترونية أو مقاصة. تأكد من القاعدة السارية مع محاسبك."}}]}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ar/" aria-label="جلال مداني"><span>جلال مداني<small>برامج التسيير</small></span></a>
+  <ul>
+    <li><a href="/ar/#logiciels">البرامج</a></li>
+    <li><a href="/ar/blog/">المدونة</a></li>
+    <li><a href="/blog/releve-deductions-tva-simpl-xml/">Français</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">واتساب</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap" style="max-width:860px">
+    <div class="crumbs"><a href="/ar/">الرئيسية</a> ‹ <a href="/ar/blog/">المدونة</a> ‹ كشف خصوم TVA عبر SIMPL</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">TASRIHI · 18 دجنبر 2026 · جلال مداني</div>
+    <h1 class="reveal">كشف خصوم الضريبة على القيمة المضافة عبر SIMPL: <span class="grad">إعداد ملف XML</span></h1>
+    <p class="lead reveal">كل شهر أو كل ثلاثة أشهر تتكرر نفس المهمة: جمع كل فواتير الشراء التي تسترجع ضريبتها، ثم إدخالها في SIMPL أو إعداد ملف XML تقبله المديرية العامة للضرائب. وخطأ بسيط في سطر واحد قد يعرّض الخصم للرفض. في هذا المقال نشرح ما يجب أن يتضمنه كشف الخصوم، والأخطاء الأكثر كلفة، وطريقة سهلة للانتقال من جدول Excel إلى ملف XML سليم.</p>
+  </div>
+</header>
+<section><div class="wrap" style="max-width:860px">
+
+<h2>ما هو كشف الخصوم؟</h2>
+<p>عند التصريح بالضريبة على القيمة المضافة، تصرّح بالضريبة المحصّلة على مبيعاتك وتخصم منها الضريبة التي أديتها على مشترياتك ومصاريفك ومعداتك. وهذا الخصم لا يتم بمجرد التصريح بالمبلغ، فالمادة 112 من المدونة العامة للضرائب تنص على أن الإقرار <b>يُرفق بكشف مفصل للخصوم</b>، فاتورة بفاتورة.</p>
+<p>بعبارة بسيطة، هو لائحة بكل فواتير الموردين التي تخصم ضريبتها خلال الفترة. وفي خدمة SIMPL-TVA يمكن <b>إدخاله مباشرة عبر الإنترنت</b> أو <b>إيداعه في ملف XML</b> (نمط EDI) وفق الصيغة التي تنشرها المديرية. وتعتمد الإدارة على هذا الكشف لمقارنة خصومك مع تصريحات مورديك.</p>
+
+<h2>البيانات الإلزامية لكل فاتورة</h2>
+<p>حسب المادة 112، يجب أن يتضمن كل سطر من الكشف ما يلي:</p>
+<div class="tablewrap"><table>
+<tr><th>المعلومة</th><th>نصيحة عملية</th></tr>
+<tr><td>مرجع الفاتورة</td><td>الرقم المكتوب في فاتورة المورد، لا رقمك الداخلي.</td></tr>
+<tr><td>الاسم أو الاسم التجاري للمورد</td><td>اكتبه بنفس الطريقة كل شهر.</td></tr>
+<tr><td>التعريف الضريبي (IF)</td><td>اطلب تصحيح أي فاتورة لا تحمله.</td></tr>
+<tr><td>التعريف الموحد للمقاولة (ICE)</td><td>15 رقما، وخطأ في رقم واحد يكفي لإفساد السطر.</td></tr>
+<tr><td>وصف السلع أو الأشغال أو الخدمات</td><td>قصير وواضح.</td></tr>
+<tr><td>المبلغ دون احتساب الرسوم</td><td>كما هو في الفاتورة دون تقريب.</td></tr>
+<tr><td>مبلغ الضريبة المذكور في الفاتورة</td><td>مع السعر المطبق.</td></tr>
+<tr><td>طريقة الأداء ومراجعه</td><td>رقم الشيك أو الكمبيالة أو مرجع التحويل، مع تاريخ الأداء.</td></tr>
+</table></div>
+<p>ملف XML يتضمن نفس هذه المعلومات في وسوم يحددها دفتر التحملات الصادر عن المديرية. وقد تتغير هذه الصيغة، لذا حمّل دائما النسخة المحيّنة من فضائك في SIMPL أو من بوابة tax.gov.ma.</p>
+
+<h2>شرط الأداء: النقطة التي ينساها الكثيرون</h2>
+<p>في المغرب يرتبط حق الخصم <b>بأداء الفاتورة</b>، فالفاتورة التي استلمتها ولم تؤدّها بعد لا مكان لها في كشف هذا الشهر، بل تدخل في كشف الشهر الذي تؤديها فيه جزئيا أو كليا.</p>
+<p>وطريقة الأداء مهمة أيضا. فالمادة 106 تستثني من الخصم الضريبة على المشتريات التي تتجاوز <b>5000 درهم في اليوم لكل مورد</b>، في حدود <b>50000 درهم في الشهر لكل مورد</b>، إذا لم تؤدّ بشيك مسطر غير قابل للتظهير أو كمبيالة أو وسيلة أداء مغناطيسية أو تحويل بنكي أو وسيلة إلكترونية أو مقاصة. وتُستثنى من هذا الشرط مشتريات الحيوانات الحية والمنتجات الفلاحية غير المحوّلة. وبما أن قوانين المالية قد تعدّل هذه الحدود، تأكد من القاعدة السارية مع محاسبك.</p>
+
+<h2>أخطاء تضيّع عليك الضريبة</h2>
+<ul>
+<li><b>خطأ في ICE أو IF</b> بسبب النسخ من ملف قديم أو قلب رقمين.</li>
+<li><b>تكرار نفس الفاتورة</b> في شهرين مختلفين أو باسمين مختلفين للمورد.</li>
+<li><b>إدراج فاتورة غير مؤداة</b> قبل أوانها.</li>
+<li><b>الأداء نقدا</b> فوق حدود المادة 106.</li>
+<li><b>مجموع الكشف لا يطابق</b> مبلغ الضريبة القابلة للخصم في الإقرار.</li>
+<li><b>فاتورة غير مطابقة</b> بدون ICE أو IF، راجع مقال <a href="/ar/blog/bayanat-fatoura-maghrib/">البيانات الإلزامية في الفاتورة</a>.</li>
+<li><b>رفض ملف XML</b> بسبب فاصلة عشرية أو صيغة تاريخ أو رمز خاص في الوصف.</li>
+</ul>
+
+<h2>الطريقة: من Excel إلى ملف XML في 6 خطوات</h2>
+<ol>
+<li><b>امسك سجلا للمشتريات</b> طيلة الشهر، سطرا لكل فاتورة.</li>
+<li><b>سجّل تاريخ الأداء ومرجعه</b> لحظة الأداء.</li>
+<li><b>صفِّ الفواتير المؤداة</b> خلال الفترة المصرّح بها.</li>
+<li><b>راجع</b> أرقام ICE والتعريف الضريبي والتكرار، وطابق المجموع مع الإقرار.</li>
+<li><b>أنشئ ملف XML</b> بصيغة المديرية بأداة تحترم دفتر التحملات.</li>
+<li><b>أودعه في SIMPL-TVA</b> مع الإقرار قبل الأجل واحتفظ بوصل الإيداع.</li>
+</ol>
+<p>أما عن الأجل، فالمقاولات التي بلغ رقم معاملاتها الخاضع للضريبة في السنة السابقة مليون درهم تصرّح مبدئيا كل شهر، والباقي كل ثلاثة أشهر. وفي التصريح الإلكتروني يتم الإيداع قبل نهاية الشهر الموالي للشهر أو الربع المصرّح به. وإذا كان سجل مشترياتك ما زال في Excel وبدأ يكبر، اقرأ <a href="/ar/blog/excel-am-barnamaj-tasyir/">Excel أم برنامج التسيير التجاري؟</a></p>
+
+<h2>TASRIHI: ملف XML لـ SIMPL انطلاقا من Excel</h2>
+<p>طوّرت TASRIHI للمقاولات ومكاتب المحاسبة التي تُعدّ تصريحاتها في Excel وتضيّع الوقت في إعادة إدخال عشرات الأسطر في SIMPL. تنطلق من ملف Excel الخاص بك، وTASRIHI يُنشئ <b>ملف XML EDI</b> جاهزا للإيداع في خدمة SIMPL التابعة للمديرية العامة للضرائب.</p>
+<ul>
+<li><b>إدخال أقل:</b> بياناتك تبقى في Excel؛</li>
+<li><b>أخطاء أقل</b> في أرقام ICE والتعريف الضريبي والمبالغ؛</li>
+<li><b>مفيد لمكاتب المحاسبة</b> التي تدبّر عدة ملفات كل شهر.</li>
+</ul>
+<p>ولتسجيل المشتريات والمصاريف وفواتير الموردين أولا بأول، يمكنك الاعتماد على برنامج التسيير التجاري <a href="https://www.fastcom.site/">FASTCOM</a>.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/212716810358?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20TASRIHI%20%D9%84%D9%83%D8%B4%D9%81%20%D8%A7%D9%84%D8%AE%D8%B5%D9%88%D9%85" target="_blank" rel="noopener">💬 اطلب تجربة TASRIHI</a><a class="btn" href="/teledeclaration-dgi-simpl/">اكتشف TASRIHI</a></div>
+
+<h2>أسئلة شائعة</h2>
+<details><summary>هل كشف الخصوم إلزامي؟</summary><p>نعم، كلما خصمت الضريبة على القيمة المضافة المؤداة على مشترياتك. فالمادة 112 من المدونة العامة للضرائب تنص على أن الإقرار يرفق بكشف مفصل للخصوم، فاتورة بفاتورة.</p></details>
+<details><summary>هل يمكن إدخال الكشف مباشرة في SIMPL بدل إرسال ملف XML؟</summary><p>تتيح خدمة SIMPL-TVA الإدخال المباشر عبر الإنترنت أو إيداع ملف XML (نمط EDI). الإدخال اليدوي مناسب عندما تكون الفواتير قليلة، أما مع عشرات الأسطر فملف XML المُعدّ من Excel يوفر الوقت ويقلل الأخطاء.</p></details>
+<details><summary>هل تُخصم الضريبة على فاتورة مؤداة نقدا؟</summary><p>حسب المادة 106 من المدونة العامة للضرائب، لا تُخصم الضريبة على المشتريات التي تتجاوز 5000 درهم في اليوم لكل مورد، في حدود 50000 درهم في الشهر لكل مورد، إذا لم تؤد بشيك مسطر غير قابل للتظهير أو كمبيالة أو وسيلة أداء مغناطيسية أو تحويل بنكي أو وسيلة إلكترونية أو مقاصة. تأكد من القاعدة السارية مع محاسبك.</p></details>
+
+<div style="height:30px"></div>
+<h3>اقرأ أيضا</h3>
+<div class="related"><a href="/ar/blog/">كل المقالات</a><a href="/ar/blog/bayanat-fatoura-maghrib/">البيانات الإلزامية في الفاتورة</a><a href="/ar/blog/ajal-adaa-qanun-69-21/">آجال الأداء حسب القانون 69-21</a><a href="/ar/blog/excel-am-barnamaj-tasyir/">Excel أم برنامج التسيير التجاري؟</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/ar/">جلال مداني</a> · برامج التسيير للمقاولات المغربية · مكناس، المغرب</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>
