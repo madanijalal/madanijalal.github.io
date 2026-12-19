@@ -20,7 +20,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Chèque sans provision au Maroc : que faire et comment l'éviter → lien FASTCHEQUE → /blog/cheque-sans-provision-maroc/ + /ar/blog/shik-bidun-rasid-maghrib/
 - [x] Sécuriser le Wi-Fi d'un commerce ou d'un bureau → cybersécurité → /blog/securiser-wifi-entreprise-maroc/ + /ar/blog/aman-wifi-mahal-maktab/
 - [x] Relevé des déductions TVA sur SIMPL : préparer le fichier XML → lien TASRIHI → /blog/releve-deductions-tva-simpl-xml/ + /ar/blog/kashf-khusum-tva-simpl/
-- [ ] Facture d'avoir au Maroc : quand et comment l'émettre → lien FASTCOM
+- [x] Facture d'avoir au Maroc : quand et comment l'émettre → lien FASTCOM → /blog/facture-avoir-maroc/ + /ar/blog/fatourat-avoir-maghrib/
 - [ ] Accès à distance sécurisé : VPN plutôt que RDP ouvert → cybersécurité
 - [ ] Calcul du salaire net au Maroc : CNSS, AMO et IR expliqués → lien logiciel de paie
 - [ ] Suivre le crédit client et relancer les impayés → lien FASTCOM
