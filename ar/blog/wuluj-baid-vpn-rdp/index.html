@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الولوج عن بعد الآمن: VPN بدل سطح المكتب البعيد المفتوح | جلال مداني</title>
+<meta name="description" content="لماذا فتح سطح المكتب البعيد (RDP) على الإنترنت خطر على المقاولة، وكيف تنتقل إلى VPN مع المصادقة الثنائية: دليل عملي في الأمن السيبراني.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/ar/blog/wuluj-baid-vpn-rdp/">
+<link rel="alternate" hreflang="ar-MA" href="https://madanijalal.github.io/ar/blog/wuluj-baid-vpn-rdp/">
+<link rel="alternate" hreflang="fr-MA" href="https://madanijalal.github.io/blog/acces-distance-vpn-rdp-pme-maroc/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:title" content="الولوج عن بعد الآمن: VPN بدل سطح المكتب البعيد المفتوح">
+<meta property="og:url" content="https://madanijalal.github.io/ar/blog/wuluj-baid-vpn-rdp/">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<style>body{font-family:Cairo,Inter,sans-serif}</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://madanijalal.github.io/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://madanijalal.github.io/ar/blog/"},{"@type":"ListItem","position":3,"name":"VPN بدل RDP المفتوح","item":"https://madanijalal.github.io/ar/blog/wuluj-baid-vpn-rdp/"}]},{"@type":"BlogPosting","headline":"الولوج عن بعد الآمن: VPN بدل سطح المكتب البعيد المفتوح","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"ar-MA","author":{"@type":"Person","name":"Jalal Madani","url":"https://madanijalal.github.io/"},"mainEntityOfPage":"https://madanijalal.github.io/ar/blog/wuluj-baid-vpn-rdp/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل تغيير منفذ سطح المكتب البعيد (3389) يكفي لحمايته؟","acceptedAnswer":{"@type":"Answer","text":"لا. تغيير المنفذ يقلل قليلا من محاولات الفحص الآلي، لكن الخدمة تبقى ظاهرة ويمكن مهاجمتها من الإنترنت. الحل الصحيح هو عدم فتح سطح المكتب البعيد على الإنترنت إطلاقا والمرور عبر VPN مع المصادقة الثنائية."}},{"@type":"Question","name":"هل يبطئ VPN العمل على برنامج التسيير؟","acceptedAnswer":{"@type":"Answer","text":"غالبا يكون التأثير ضعيفا، لأن السرعة تتعلق أساسا بجودة الإنترنت في المكتب وعند المستخدم. والطريقة الأكثر راحة هي الاتصال بسطح المكتب البعيد لحاسوب أو خادم المكتب، ولكن من داخل VPN."}},{"@type":"Question","name":"هل برامج التحكم عن بعد الخاصة بالدعم التقني بديل مناسب؟","acceptedAnswer":{"@type":"Answer","text":"هي عملية لتدخل تقني مؤقت، بشرط حماية الحساب بالمصادقة الثنائية وعدم ترك ولوج دائم بدون مراقبة. أما للعمل اليومي لعدة موظفين، فشبكة VPN تديرها المقاولة تبقى أسهل في التحكم."}}]}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ar/" aria-label="جلال مداني"><span>جلال مداني<small>برامج التسيير</small></span></a>
+  <ul>
+    <li><a href="/ar/#logiciels">البرامج</a></li>
+    <li><a href="/ar/blog/">المدونة</a></li>
+    <li><a href="/blog/acces-distance-vpn-rdp-pme-maroc/">Français</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">واتساب</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap" style="max-width:860px">
+    <div class="crumbs"><a href="/ar/">الرئيسية</a> ‹ <a href="/ar/blog/">المدونة</a> ‹ VPN بدل RDP المفتوح</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">الأمن السيبراني · 20 دجنبر 2026 · جلال مداني</div>
+    <h1 class="reveal">الولوج عن بعد الآمن: <span class="grad">VPN بدل سطح المكتب البعيد المفتوح</span></h1>
+    <p class="lead reveal">صاحب المحل يريد متابعة المبيعات من منزله، والمحاسب يحتاج إلى العمل على الخادم يوم السبت، ومكتب المحاسبة (الفيديسيير) يطلب الوصول إلى الملفات. الحل «السريع» الذي نجده في كثير من المقاولات المغربية هو فتح سطح المكتب البعيد في ويندوز (RDP) مباشرة على الإنترنت عبر تحويل منفذ في الراوتر. الأمر يشتغل فعلا، لكنه من أكثر الأبواب التي يستغلها المخترقون. في هذا المقال نشرح السبب، وكيف تضع ولوجا عن بعد آمنا عبر VPN.</p>
+  </div>
+</header>
+<section><div class="wrap" style="max-width:860px">
+
+<h2>ماذا يعني سطح المكتب البعيد المفتوح على الإنترنت؟</h2>
+<p><b>سطح المكتب البعيد</b> (RDP) يسمح بالتحكم في حاسوب أو خادم ويندوز وكأنك جالس أمامه. داخل شبكة المقاولة هو أداة مفيدة جدا. لكن المشكل يبدأ عندما يُفتح للولوج من أي مكان: يضيف تقني قاعدة في الراوتر توجّه منفذ سطح المكتب البعيد (3389 افتراضيا، أو منفذا آخر «مموّها») نحو الخادم.</p>
+<p>منذ تلك اللحظة، لم يعد صاحب المقاولة وحده من يصل إلى شاشة الدخول، بل العالم كله. برامج آلية تفحص الإنترنت باستمرار بحثا عن هذه الخدمات المكشوفة، ثم تجرب آلاف أسماء المستخدمين وكلمات السر، أو تستغل ثغرة إذا لم يكن الخادم محدّثا.</p>
+
+<h2>لماذا هذا خطير على المقاولة؟</h2>
+<ul>
+<li><b>هجمات التخمين:</b> حسابات مثل «administrateur» أو «admin» أو اسم موظف تُجرَّب ليلا ونهارا بكلمات سر شائعة.</li>
+<li><b>كلمات سر مسرّبة:</b> كلمة سر سُرقت من موقع آخر قد تكفي إذا لم تكن المصادقة الثنائية مفعّلة.</li>
+<li><b>ثغرات الخدمة:</b> خادم ويندوز غير محدّث قد يُخترق دون معرفة كلمة السر.</li>
+<li><b>وصول مباشر إلى قلب النظام:</b> المهاجم يجد نفسه على الخادم الذي يحتوي قاعدة بيانات برنامج التسيير التجاري والملفات المشتركة، وأحيانا النسخ الاحتياطية.</li>
+<li><b>برامج الفدية:</b> ولوج RDP مخترق طريق معروف لزرع برنامج فدية يشفّر بيانات المقاولة كلها. اقرأ <a href="/ar/blog/himaya-min-baramij-al-fidya/">الحماية من برامج الفدية</a>.</li>
+</ul>
+
+<h2>VPN: المبدأ والمزايا</h2>
+<p><b>VPN</b> أو الشبكة الخاصة الافتراضية ينشئ نفقا مشفّرا بين حاسوب المستخدم وشبكة المكتب. وما دام المستخدم لم يتحقق من هويته في VPN، فلا يرى شيئا من الشبكة الداخلية: لا الخادم ولا سطح المكتب البعيد ولا الملفات. ويبقى سطح المكتب البعيد متاحا، لكن <b>فقط من داخل النفق</b>.</p>
+<div class="tablewrap"><table>
+<tr><th>المعيار</th><th>RDP مفتوح على الإنترنت</th><th>VPN + سطح مكتب بعيد داخلي</th></tr>
+<tr><td>الظهور على الإنترنت</td><td>الخادم مكشوف للجميع</td><td>بوابة VPN فقط هي الظاهرة</td></tr>
+<tr><td>المصادقة الثنائية</td><td>نادرا ما تكون مفعّلة</td><td>سهلة التفعيل على البوابة</td></tr>
+<tr><td>التحكم في الصلاحيات</td><td>أي حساب ويندوز يمكن تجربته</td><td>حسابات شخصية وصلاحيات حسب المجموعة</td></tr>
+<tr><td>السجلات</td><td>متفرقة على الخادم</td><td>مركزية: من اتصل، متى ومن أين</td></tr>
+<tr><td>مغادرة موظف</td><td>يجب تذكّر كل ولوج</td><td>يكفي تعطيل حسابه في VPN</td></tr>
+</table></div>
+
+<h2>خطوات وضع ولوج عن بعد آمن</h2>
+<ol>
+<li><b>الجرد:</b> من يتصل عن بعد، وبماذا (الخادم، حاسوب، برنامج التسيير، الملفات)، ومن أي أجهزة.</li>
+<li><b>إغلاق تحويلات المنافذ</b> نحو سطح المكتب البعيد في الراوتر. هذه أول وأهم خطوة.</li>
+<li><b>اختيار بوابة VPN</b> موثوقة: جدار ناري مهني مثل FortiGate مع برنامج VPN الخاص به، أو راوتر يدعم VPN بشكل صحيح ويتلقى التحديثات.</li>
+<li><b>حساب لكل شخص،</b> ويفضل ربطه بدليل المقاولة (Active Directory)، وليس حسابا مشتركا.</li>
+<li><b>تفعيل المصادقة الثنائية</b> على VPN عبر تطبيق في الهاتف. اقرأ <a href="/ar/blog/kalimat-sir-mfa-maghrib/">كلمات السر والمصادقة الثنائية</a>.</li>
+<li><b>تقليص الصلاحيات:</b> نفتح لكل مجموعة ما تحتاجه فقط.</li>
+<li><b>إبقاء سطح المكتب البعيد داخليا</b> مع تفعيل المصادقة على مستوى الشبكة (NLA) وكلمات سر قوية.</li>
+<li><b>التحديث المنتظم</b> للجدار الناري والخادم والحواسيب، ومراجعة سجلات الاتصال.</li>
+</ol>
+
+<h2>نصائح للمستخدمين</h2>
+<ul>
+<li>الاتصال من <b>حاسوب محدّث</b> ومحمي بمضاد فيروسات، ويفضّل أن تقدمه المقاولة.</li>
+<li>تجنّب <b>الحواسيب المشتركة</b> مثل مقاهي الإنترنت.</li>
+<li>عدم مشاركة كلمات السر، وعدم قبول طلب مصادقة ثنائية لم تطلبه أنت.</li>
+<li>قطع الاتصال بـ VPN وإغلاق الجلسة عند نهاية العمل.</li>
+<li>الإبلاغ فورا عن ضياع أو سرقة حاسوب أو هاتف يُستعمل للولوج.</li>
+</ul>
+
+<h2>ولمجرد الاطلاع على الفواتير؟</h2>
+<p>ليس كل شخص في حاجة إلى ولوج كامل للخادم. إذا كان الهدف هو متابعة النشاط، فالأفضل استعمال حل مصمم لذلك. مثلا <a href="https://www.fastcom.site/" target="_blank" rel="noopener">FASTCOM</a>، برنامج التسيير التجاري من تطوير جلال مداني، متوفر بنسخة محلية وشبكية وويب، مع مزامنة سحابية و<b>الاطلاع على الفواتير من الهاتف</b>، فيتابع صاحب المقاولة مبيعاته دون فتح سطح المكتب البعيد للخادم. أما الإدارة والإدخال الكامل، فطريقها الصحيح هو VPN.</p>
+
+<h2>تشخيص للولوج عن بعد في مقاولتك</h2>
+<p>يملك جلال مداني أكثر من 21 سنة من الخبرة في الأنظمة والشبكات والأمن المعلوماتي: Active Directory، الجدار الناري FortiGate، Microsoft 365 والنسخ الاحتياطي. ويقترح على المقاولات والمحلات ومكاتب المحاسبة <b>تشخيصا أمنيا</b> يشمل البحث عن الخدمات المكشوفة على الإنترنت، ضبط الجدار الناري وVPN، المصادقة الثنائية، الصلاحيات والنسخ الاحتياطي، مع توصيات عملية تناسب حجمكم، إلى جانب <b>جلسات توعية بالتصيّد</b>.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/212716810358?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%AA%D8%B4%D8%AE%D9%8A%D8%B5%20%D9%84%D9%84%D8%A3%D9%85%D9%86%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%20(VPN%20%D9%88%D8%A7%D9%84%D9%88%D9%84%D9%88%D8%AC%20%D8%B9%D9%86%20%D8%A8%D8%B9%D8%AF)" target="_blank" rel="noopener">💬 اطلب تشخيصا أمنيا</a><a class="btn" href="/ar/blog/aman-wifi-mahal-maktab/">اقرأ: تأمين الواي فاي</a></div>
+
+<h2>أسئلة شائعة</h2>
+<details><summary>هل تغيير منفذ سطح المكتب البعيد (3389) يكفي لحمايته؟</summary><p>لا. تغيير المنفذ يقلل قليلا من محاولات الفحص الآلي، لكن الخدمة تبقى ظاهرة ويمكن مهاجمتها من الإنترنت. الحل الصحيح هو عدم فتح سطح المكتب البعيد على الإنترنت إطلاقا والمرور عبر VPN مع المصادقة الثنائية.</p></details>
+<details><summary>هل يبطئ VPN العمل على برنامج التسيير؟</summary><p>غالبا يكون التأثير ضعيفا، لأن السرعة تتعلق أساسا بجودة الإنترنت في المكتب وعند المستخدم. والطريقة الأكثر راحة هي الاتصال بسطح المكتب البعيد لحاسوب أو خادم المكتب، ولكن من داخل VPN.</p></details>
+<details><summary>هل برامج التحكم عن بعد الخاصة بالدعم التقني بديل مناسب؟</summary><p>هي عملية لتدخل تقني مؤقت، بشرط حماية الحساب بالمصادقة الثنائية وعدم ترك ولوج دائم بدون مراقبة. أما للعمل اليومي لعدة موظفين، فشبكة VPN تديرها المقاولة تبقى أسهل في التحكم.</p></details>
+
+<div style="height:30px"></div>
+<h3>اقرأ أيضا</h3>
+<div class="related"><a href="/ar/blog/">كل المقالات</a><a href="/ar/blog/himaya-min-baramij-al-fidya/">الحماية من برامج الفدية</a><a href="/ar/blog/kalimat-sir-mfa-maghrib/">كلمات السر والمصادقة الثنائية</a><a href="/ar/blog/nuskha-ihtiyatiya-3-2-1/">النسخ الاحتياطي: قاعدة 3-2-1</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/ar/">جلال مداني</a> · برامج التسيير للمقاولات المغربية · مكناس، المغرب</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>

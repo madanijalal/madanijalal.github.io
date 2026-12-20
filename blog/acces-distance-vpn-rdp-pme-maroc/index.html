@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accès à distance sécurisé : VPN plutôt que RDP ouvert | Jalal Madani</title>
+<meta name="description" content="Bureau à distance (RDP) ouvert sur Internet : pourquoi c'est risqué et comment passer à un VPN avec double authentification dans une PME au Maroc.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/blog/acces-distance-vpn-rdp-pme-maroc/">
+<link rel="alternate" hreflang="fr-MA" href="https://madanijalal.github.io/blog/acces-distance-vpn-rdp-pme-maroc/">
+<link rel="alternate" hreflang="ar-MA" href="https://madanijalal.github.io/ar/blog/wuluj-baid-vpn-rdp/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:title" content="Accès à distance sécurisé : VPN plutôt que RDP ouvert">
+<meta property="og:description" content="Travailler à distance sur le serveur ou le logiciel de gestion sans exposer le bureau à distance sur Internet : VPN, MFA et bonnes pratiques pour les PME marocaines.">
+<meta property="og:url" content="https://madanijalal.github.io/blog/acces-distance-vpn-rdp-pme-maroc/">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://madanijalal.github.io/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://madanijalal.github.io/blog/"},{"@type":"ListItem","position":3,"name":"VPN plutôt que RDP ouvert","item":"https://madanijalal.github.io/blog/acces-distance-vpn-rdp-pme-maroc/"}]},{"@type":"BlogPosting","headline":"Accès à distance sécurisé : VPN plutôt que RDP ouvert","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"fr-MA","author":{"@type":"Person","name":"Jalal Madani","url":"https://madanijalal.github.io/"},"mainEntityOfPage":"https://madanijalal.github.io/blog/acces-distance-vpn-rdp-pme-maroc/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Changer le port du bureau à distance (3389) suffit-il à le protéger ?","acceptedAnswer":{"@type":"Answer","text":"Non. Changer le port réduit un peu le bruit des scans automatiques, mais le service reste visible et attaquable depuis Internet. La bonne solution est de ne plus exposer le bureau à distance du tout et de passer par un VPN avec double authentification."}},{"@type":"Question","name":"Un VPN ralentit-il le travail sur le logiciel de gestion ?","acceptedAnswer":{"@type":"Answer","text":"En général, l'impact est faible : la vitesse dépend surtout de la connexion Internet du bureau et de celle de l'utilisateur. Pour un logiciel de gestion, le plus confortable est souvent de se connecter en bureau à distance à un poste ou serveur du bureau, mais à travers le VPN."}},{"@type":"Question","name":"Les logiciels de prise en main à distance (type assistance) sont-ils une alternative ?","acceptedAnswer":{"@type":"Answer","text":"Ils sont pratiques pour un dépannage ponctuel, à condition d'avoir un compte protégé par double authentification et de ne pas laisser un accès permanent sans surveillance. Pour un travail quotidien de plusieurs employés, un VPN géré par l'entreprise reste plus maîtrisable."}}]}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="Jalal Madani — accueil"><span>Jalal Madani<small>Logiciels de gestion</small></span></a>
+  <ul>
+    <li><a href="/#logiciels">Logiciels</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/application-sur-mesure-maroc/">Sur mesure</a></li>
+    <li><a href="/ar/blog/wuluj-baid-vpn-rdp/">العربية</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">WhatsApp</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap" style="max-width:860px">
+    <div class="crumbs"><a href="/">Accueil</a> › <a href="/blog/">Blog</a> › VPN plutôt que RDP ouvert</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">Cybersécurité · 20 décembre 2026 · Jalal Madani</div>
+    <h1 class="reveal">Accès à distance sécurisé : <span class="grad">VPN plutôt que RDP ouvert</span></h1>
+    <p class="lead reveal">Le gérant veut consulter ses ventes depuis chez lui, le comptable doit travailler sur le serveur le samedi, la fiduciaire a besoin d'accéder aux dossiers. La solution « rapide » souvent installée dans les PME marocaines : ouvrir le bureau à distance de Windows (RDP) directement sur Internet, avec une redirection de port sur la box. Ça marche… et c'est l'une des portes d'entrée préférées des pirates. Voici pourquoi, et comment mettre en place un accès à distance propre avec un VPN.</p>
+  </div>
+</header>
+<section><div class="wrap" style="max-width:860px">
+
+<h2>RDP ouvert sur Internet : de quoi parle-t-on ?</h2>
+<p>Le <b>bureau à distance</b> (Remote Desktop Protocol, RDP) permet de prendre la main sur un ordinateur ou un serveur Windows comme si l'on était assis devant. Utilisé à l'intérieur du réseau de l'entreprise, c'est un outil très pratique. Le problème commence quand on le rend accessible depuis n'importe où sur Internet : un technicien crée une règle sur le routeur qui renvoie le port du bureau à distance (3389 par défaut, ou un autre port « déguisé ») vers le serveur.</p>
+<p>À partir de ce moment, ce n'est pas seulement le gérant qui peut atteindre l'écran de connexion du serveur : c'est le monde entier. Des robots parcourent Internet en permanence à la recherche de ces services exposés, puis essaient des milliers de combinaisons d'identifiants, ou exploitent une faille si le serveur n'est pas à jour.</p>
+
+<h2>Pourquoi c'est dangereux pour une PME</h2>
+<ul>
+<li><b>Attaques par force brute</b> : les comptes comme « administrateur », « admin » ou le prénom d'un employé sont testés avec des mots de passe courants, jour et nuit.</li>
+<li><b>Mots de passe réutilisés ou fuités</b> : un mot de passe volé ailleurs peut suffire si aucune double authentification n'est en place.</li>
+<li><b>Failles du service</b> : un serveur Windows sans mises à jour peut être compromis sans même connaître le mot de passe.</li>
+<li><b>Accès direct au cœur du système</b> : une fois connecté, l'attaquant est sur le serveur qui héberge la base du logiciel de gestion, les fichiers partagés et parfois les sauvegardes.</li>
+<li><b>Ransomware</b> : un accès RDP compromis est une voie classique pour déposer un rançongiciel qui chiffre les données de toute l'entreprise. Voir notre article <a href="/blog/cybersecurite-pme-maroc-ransomware/">se protéger des ransomwares</a>.</li>
+</ul>
+
+<h2>Le VPN : principe et avantages</h2>
+<p>Un <b>VPN</b> (réseau privé virtuel) crée un tunnel chiffré entre l'ordinateur de l'utilisateur et le réseau du bureau. Tant que l'utilisateur n'est pas authentifié sur le VPN, il ne voit rien du réseau interne : ni le serveur, ni le bureau à distance, ni les dossiers partagés. Le bureau à distance reste utilisable, mais <b>uniquement à l'intérieur du tunnel</b>.</p>
+<div class="tablewrap"><table>
+<tr><th>Critère</th><th>RDP ouvert sur Internet</th><th>VPN + bureau à distance interne</th></tr>
+<tr><td>Visibilité depuis Internet</td><td>Le serveur est exposé à tous</td><td>Seule la passerelle VPN est visible</td></tr>
+<tr><td>Chiffrement</td><td>Celui du protocole RDP seul</td><td>Tunnel chiffré pour tout le trafic</td></tr>
+<tr><td>Double authentification</td><td>Rarement en place</td><td>Facile à activer sur la passerelle</td></tr>
+<tr><td>Contrôle des accès</td><td>Tout compte Windows peut tenter</td><td>Comptes VPN nominatifs, droits par groupe</td></tr>
+<tr><td>Journalisation</td><td>Dispersée sur le serveur</td><td>Centralisée : qui s'est connecté, quand, d'où</td></tr>
+<tr><td>Départ d'un employé</td><td>Il faut penser à chaque accès</td><td>On désactive son compte VPN et c'est fini</td></tr>
+</table></div>
+
+<h2>Mettre en place un accès à distance propre, étape par étape</h2>
+<ol>
+<li><b>Faire l'inventaire</b> : qui se connecte à distance, à quoi (serveur, poste, logiciel de gestion, dossiers), et depuis quels appareils.</li>
+<li><b>Fermer les redirections de ports</b> vers le bureau à distance sur la box ou le routeur. C'est la première action, et la plus importante.</li>
+<li><b>Choisir la passerelle VPN</b> : un pare-feu professionnel (par exemple FortiGate, avec son client VPN) ou un routeur qui gère correctement le VPN. Évitez les solutions bricolées sans mises à jour.</li>
+<li><b>Créer des comptes nominatifs</b> : un compte par personne, idéalement relié à l'annuaire de l'entreprise (Active Directory), jamais un compte partagé.</li>
+<li><b>Activer la double authentification (MFA)</b> sur le VPN : code sur une application mobile ou notification à valider. Voir <a href="/blog/mots-de-passe-mfa-pme-maroc/">mots de passe et MFA</a>.</li>
+<li><b>Limiter les droits</b> : la fiduciaire n'a pas besoin d'accéder aux caméras, le commercial n'a pas besoin du serveur entier. On ouvre uniquement ce qui est nécessaire, par groupe.</li>
+<li><b>Garder le bureau à distance en interne</b>, avec l'authentification au niveau du réseau (NLA) activée et des comptes Windows protégés par des mots de passe forts.</li>
+<li><b>Mettre à jour</b> le pare-feu, le serveur et les postes, et vérifier régulièrement les journaux de connexion.</li>
+</ol>
+
+<h2>Les bonnes pratiques côté utilisateur</h2>
+<ul>
+<li>Se connecter depuis un <b>ordinateur à jour</b>, avec antivirus actif, de préférence fourni par l'entreprise.</li>
+<li>Éviter les <b>ordinateurs partagés</b> (cybercafé, ordinateur familial utilisé par les enfants) pour accéder au serveur.</li>
+<li>Ne jamais <b>communiquer ses identifiants</b> ni valider une demande de double authentification qu'on n'a pas initiée.</li>
+<li><b>Se déconnecter</b> du VPN et fermer la session à distance en fin de travail.</li>
+<li>Signaler immédiatement la <b>perte ou le vol</b> d'un ordinateur ou d'un téléphone utilisé pour le VPN.</li>
+</ul>
+
+<h2>Et pour consulter simplement ses factures ?</h2>
+<p>Tout le monde n'a pas besoin d'un accès complet au serveur. Si le besoin est de suivre son activité, une solution conçue pour cela évite d'ouvrir le réseau. Par exemple, <a href="https://www.fastcom.site/" target="_blank" rel="noopener">FASTCOM</a>, le logiciel de gestion commerciale de Jalal Madani, existe en version locale, réseau et web, avec une synchronisation cloud et la <b>consultation des factures depuis le téléphone</b>. Le gérant suit ses ventes sans qu'on expose le bureau à distance du serveur. Pour l'administration et la saisie complète, le VPN reste la voie propre.</p>
+
+<h2>Un diagnostic de vos accès à distance</h2>
+<p>Jalal Madani a plus de 21 ans d'expérience en systèmes, réseaux et sécurité : Active Directory, pare-feu FortiGate, Microsoft 365 et sauvegardes. Il propose aux PME, commerces et fiduciaires marocaines un <b>diagnostic de sécurité</b> : recherche des services exposés sur Internet, configuration du pare-feu et du VPN, double authentification, droits d'accès, sauvegardes et postes de travail, avec des recommandations concrètes adaptées à votre taille. Il anime aussi des <b>sessions de sensibilisation au phishing</b> pour vos équipes.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/212716810358?text=Bonjour%2C%20je%20veux%20un%20diagnostic%20cybers%C3%A9curit%C3%A9%20(acc%C3%A8s%20%C3%A0%20distance%20et%20VPN)%20pour%20mon%20entreprise" target="_blank" rel="noopener">💬 Demander un diagnostic</a><a class="btn" href="/blog/securiser-wifi-entreprise-maroc/">Lire : sécuriser le Wi-Fi</a></div>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Changer le port du bureau à distance (3389) suffit-il à le protéger ?</summary><p>Non. Changer le port réduit un peu le bruit des scans automatiques, mais le service reste visible et attaquable depuis Internet. La bonne solution est de ne plus exposer le bureau à distance du tout et de passer par un VPN avec double authentification.</p></details>
+<details><summary>Un VPN ralentit-il le travail sur le logiciel de gestion ?</summary><p>En général, l'impact est faible : la vitesse dépend surtout de la connexion Internet du bureau et de celle de l'utilisateur. Pour un logiciel de gestion, le plus confortable est souvent de se connecter en bureau à distance à un poste ou serveur du bureau, mais à travers le VPN.</p></details>
+<details><summary>Les logiciels de prise en main à distance (type assistance) sont-ils une alternative ?</summary><p>Ils sont pratiques pour un dépannage ponctuel, à condition d'avoir un compte protégé par double authentification et de ne pas laisser un accès permanent sans surveillance. Pour un travail quotidien de plusieurs employés, un VPN géré par l'entreprise reste plus maîtrisable.</p></details>
+
+<div style="height:30px"></div>
+<h3>Voir aussi</h3>
+<div class="related"><a href="/blog/">Tous les articles</a><a href="/blog/cybersecurite-pme-maroc-ransomware/">Se protéger des ransomwares</a><a href="/blog/mots-de-passe-mfa-pme-maroc/">Mots de passe et double authentification</a><a href="/blog/sauvegarde-donnees-logiciel-gestion-3-2-1/">Sauvegardes : la règle 3-2-1</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/">Jalal Madani</a> · Logiciels de gestion pour entreprises marocaines · Meknès, Maroc</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>

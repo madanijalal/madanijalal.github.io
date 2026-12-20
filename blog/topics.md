@@ -21,7 +21,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Sécuriser le Wi-Fi d'un commerce ou d'un bureau → cybersécurité → /blog/securiser-wifi-entreprise-maroc/ + /ar/blog/aman-wifi-mahal-maktab/
 - [x] Relevé des déductions TVA sur SIMPL : préparer le fichier XML → lien TASRIHI → /blog/releve-deductions-tva-simpl-xml/ + /ar/blog/kashf-khusum-tva-simpl/
 - [x] Facture d'avoir au Maroc : quand et comment l'émettre → lien FASTCOM → /blog/facture-avoir-maroc/ + /ar/blog/fatourat-avoir-maghrib/
-- [ ] Accès à distance sécurisé : VPN plutôt que RDP ouvert → cybersécurité
+- [x] Accès à distance sécurisé : VPN plutôt que RDP ouvert → cybersécurité → /blog/acces-distance-vpn-rdp-pme-maroc/ + /ar/blog/wuluj-baid-vpn-rdp/
 - [ ] Calcul du salaire net au Maroc : CNSS, AMO et IR expliqués → lien logiciel de paie
 - [ ] Suivre le crédit client et relancer les impayés → lien FASTCOM
 - [ ] Gestion commerciale pour entreprise de BTP : suivi par chantier → lien FASTCOM
