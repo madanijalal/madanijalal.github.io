@@ -23,8 +23,18 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Facture d'avoir au Maroc : quand et comment l'émettre → lien FASTCOM → /blog/facture-avoir-maroc/ + /ar/blog/fatourat-avoir-maghrib/
 - [x] Accès à distance sécurisé : VPN plutôt que RDP ouvert → cybersécurité → /blog/acces-distance-vpn-rdp-pme-maroc/ + /ar/blog/wuluj-baid-vpn-rdp/
 - [x] Calcul du salaire net au Maroc : CNSS, AMO et IR expliqués → lien logiciel de paie → /blog/calcul-salaire-net-maroc-cnss-amo-ir/ + /ar/blog/hisab-ajr-safi-maghrib/
-- [ ] Suivre le crédit client et relancer les impayés → lien FASTCOM
+- [x] Suivre le crédit client et relancer les impayés → lien FASTCOM → /blog/suivi-credit-client-relance-impayes/ + /ar/blog/tatabbu-kridi-zabana/
 - [ ] Gestion commerciale pour entreprise de BTP : suivi par chantier → lien FASTCOM
 - [ ] Que faire en cas de cyberattaque : les 10 premières actions → cybersécurité
 - [ ] Déclaration des traitements et salaires (IR) sur SIMPL → lien TASRIHI
 - [ ] Inventaire de fin d'année : méthode pas à pas pour une PME → lien FASTCOM/FASTSTOCK
+- [ ] Remplir un chèque au Maroc : montant en lettres, date, endossement et erreurs fréquentes → lien FASTCHEQUE
+- [ ] Mettre à jour Windows et ses logiciels : pourquoi c'est vital pour une PME → cybersécurité
+- [ ] Calculer sa marge et fixer ses prix de vente avec le CUMP → lien FASTCOM
+- [ ] Gérer un portefeuille d'effets : chèques et LCN reçus, remise à l'encaissement → lien FASTCHEQUE
+- [ ] Gestion multi-dépôts : suivre le stock entre magasin et entrepôt → lien FASTSTOCK
+- [ ] Microsoft 365 en PME : les réglages de sécurité à activer → cybersécurité
+- [ ] Bon de commande fournisseur et réception : maîtriser ses achats → lien FASTCOM
+- [ ] Imprimer des chèques en arabe au Maroc : ce qu'il faut savoir → lien FASTCHEQUE
+- [ ] Application sur mesure ou logiciel standard : comment décider → lien application sur mesure
+- [ ] Faux ordres de virement et fraude au président : protéger sa PME → cybersécurité
