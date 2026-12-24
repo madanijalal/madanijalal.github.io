@@ -25,7 +25,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Calcul du salaire net au Maroc : CNSS, AMO et IR expliqués → lien logiciel de paie → /blog/calcul-salaire-net-maroc-cnss-amo-ir/ + /ar/blog/hisab-ajr-safi-maghrib/
 - [x] Suivre le crédit client et relancer les impayés → lien FASTCOM → /blog/suivi-credit-client-relance-impayes/ + /ar/blog/tatabbu-kridi-zabana/
 - [x] Gestion commerciale pour entreprise de BTP : suivi par chantier → lien FASTCOM → /blog/logiciel-gestion-chantier-btp-maroc/ + /ar/blog/tasyir-awrash-btp-maghrib/
-- [ ] Que faire en cas de cyberattaque : les 10 premières actions → cybersécurité
+- [x] Que faire en cas de cyberattaque : les 10 premières actions → cybersécurité → /blog/cyberattaque-pme-maroc-que-faire/ + /ar/blog/hujum-sibrani-awal-khutuwat/
 - [ ] Déclaration des traitements et salaires (IR) sur SIMPL → lien TASRIHI
 - [ ] Inventaire de fin d'année : méthode pas à pas pour une PME → lien FASTCOM/FASTSTOCK
 - [ ] Remplir un chèque au Maroc : montant en lettres, date, endossement et erreurs fréquentes → lien FASTCHEQUE
