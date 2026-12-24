@@ -1,8 +1,9 @@
 # Sujets du blog (file d'attente)
 
 La tâche quotidienne prend le premier sujet non coché, écrit l'article, puis coche la ligne en ajoutant le slug.
-Alterner les thèmes : FASTCOM / gestion commerciale, FASTCHEQUE / chèques et LCN, gestion (stock, paie, DGI), cybersécurité des PME.
-Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant cette alternance.
+Objectif : faire venir des clients pour FASTCOM et FASTCHEQUE. Depuis le 24/12/2026, les nouveaux sujets portent UNIQUEMENT sur ces deux logiciels.
+Alterner : FASTCOM (gestion commerciale, facturation, stock, crédit client) / FASTCHEQUE (chèques, LCN, échéances, impayés).
+Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant cette alternance FASTCOM / FASTCHEQUE.
 
 - [x] Logiciel de gestion commerciale au Maroc : comment bien choisir → /blog/logiciel-gestion-commerciale-maroc-guide/
 - [x] Imprimer ses chèques et LCN au Maroc → /blog/logiciel-impression-cheque-maroc/
@@ -26,15 +27,26 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Suivre le crédit client et relancer les impayés → lien FASTCOM → /blog/suivi-credit-client-relance-impayes/ + /ar/blog/tatabbu-kridi-zabana/
 - [x] Gestion commerciale pour entreprise de BTP : suivi par chantier → lien FASTCOM → /blog/logiciel-gestion-chantier-btp-maroc/ + /ar/blog/tasyir-awrash-btp-maghrib/
 - [x] Que faire en cas de cyberattaque : les 10 premières actions → cybersécurité → /blog/cyberattaque-pme-maroc-que-faire/ + /ar/blog/hujum-sibrani-awal-khutuwat/
-- [ ] Déclaration des traitements et salaires (IR) sur SIMPL → lien TASRIHI
-- [ ] Inventaire de fin d'année : méthode pas à pas pour une PME → lien FASTCOM/FASTSTOCK
 - [ ] Remplir un chèque au Maroc : montant en lettres, date, endossement et erreurs fréquentes → lien FASTCHEQUE
-- [ ] Mettre à jour Windows et ses logiciels : pourquoi c'est vital pour une PME → cybersécurité
+- [ ] Logiciel de facturation gratuit ou payant au Maroc : ce qu'il faut vérifier avant de choisir → lien FASTCOM
+- [ ] Imprimer des chèques en arabe au Maroc : ce qu'il faut savoir → lien FASTCHEQUE
 - [ ] Calculer sa marge et fixer ses prix de vente avec le CUMP → lien FASTCOM
 - [ ] Gérer un portefeuille d'effets : chèques et LCN reçus, remise à l'encaissement → lien FASTCHEQUE
-- [ ] Gestion multi-dépôts : suivre le stock entre magasin et entrepôt → lien FASTSTOCK
-- [ ] Microsoft 365 en PME : les réglages de sécurité à activer → cybersécurité
+- [ ] Inventaire de fin d'année : méthode pas à pas pour une PME → lien FASTCOM
+- [ ] Logiciel d'impression de chèques au Maroc : les critères pour bien choisir → lien FASTCHEQUE
 - [ ] Bon de commande fournisseur et réception : maîtriser ses achats → lien FASTCOM
-- [ ] Imprimer des chèques en arabe au Maroc : ce qu'il faut savoir → lien FASTCHEQUE
-- [ ] Application sur mesure ou logiciel standard : comment décider → lien application sur mesure
-- [ ] Faux ordres de virement et fraude au président : protéger sa PME → cybersécurité
+- [ ] Suivre les échéances des chèques et LCN émis pour éviter les rejets → lien FASTCHEQUE
+- [ ] Logiciel de gestion commerciale pour quincaillerie et droguerie au Maroc → lien FASTCOM
+- [ ] Montant en lettres en arabe et en français : éviter les erreurs sur les chèques → lien FASTCHEQUE
+- [ ] Logiciel de gestion commerciale pour grossiste et distributeur au Maroc → lien FASTCOM
+- [ ] Préparer ses chèques et LCN en darija avec un assistant IA → lien FASTCHEQUE
+- [ ] Consulter ses ventes et factures depuis son téléphone → lien FASTCOM
+
+## En pause (hors focus FASTCOM / FASTCHEQUE, ne pas traiter)
+
+- Déclaration des traitements et salaires (IR) sur SIMPL → TASRIHI
+- Mettre à jour Windows et ses logiciels : pourquoi c'est vital pour une PME → cybersécurité
+- Gestion multi-dépôts : suivre le stock entre magasin et entrepôt → FASTSTOCK
+- Microsoft 365 en PME : les réglages de sécurité à activer → cybersécurité
+- Application sur mesure ou logiciel standard : comment décider → application sur mesure
+- Faux ordres de virement et fraude au président : protéger sa PME → cybersécurité
