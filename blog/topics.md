@@ -27,7 +27,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Suivre le crédit client et relancer les impayés → lien FASTCOM → /blog/suivi-credit-client-relance-impayes/ + /ar/blog/tatabbu-kridi-zabana/
 - [x] Gestion commerciale pour entreprise de BTP : suivi par chantier → lien FASTCOM → /blog/logiciel-gestion-chantier-btp-maroc/ + /ar/blog/tasyir-awrash-btp-maghrib/
 - [x] Que faire en cas de cyberattaque : les 10 premières actions → cybersécurité → /blog/cyberattaque-pme-maroc-que-faire/ + /ar/blog/hujum-sibrani-awal-khutuwat/
-- [ ] Remplir un chèque au Maroc : montant en lettres, date, endossement et erreurs fréquentes → lien FASTCHEQUE
+- [x] Remplir un chèque au Maroc : montant en lettres, date, endossement et erreurs fréquentes → lien FASTCHEQUE → /blog/remplir-cheque-maroc/ + /ar/blog/kitabat-shik-maghrib/
 - [ ] Logiciel de facturation gratuit ou payant au Maroc : ce qu'il faut vérifier avant de choisir → lien FASTCOM
 - [ ] Imprimer des chèques en arabe au Maroc : ce qu'il faut savoir → lien FASTCHEQUE
 - [ ] Calculer sa marge et fixer ses prix de vente avec le CUMP → lien FASTCOM
