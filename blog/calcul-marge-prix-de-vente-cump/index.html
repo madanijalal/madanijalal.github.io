@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculer sa marge et son prix de vente avec le CUMP au Maroc | FASTCOM</title>
+<meta name="description" content="Calcul de marge et prix de vente avec le CUMP : formules, exemple chiffré, taux de marge ou de marque, et les erreurs qui faussent vos bénéfices.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://madanijalal.github.io/blog/calcul-marge-prix-de-vente-cump/">
+<link rel="alternate" hreflang="fr-MA" href="https://madanijalal.github.io/blog/calcul-marge-prix-de-vente-cump/">
+<link rel="alternate" hreflang="ar-MA" href="https://madanijalal.github.io/ar/blog/hisab-hamish-ribh-cump/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:title" content="Calculer sa marge et fixer ses prix de vente avec le CUMP">
+<meta property="og:description" content="Coût moyen pondéré, taux de marge, taux de marque, prix HT et TTC : la méthode pas à pas pour un commerçant marocain, avec un exemple chiffré.">
+<meta property="og:url" content="https://madanijalal.github.io/blog/calcul-marge-prix-de-vente-cump/">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://madanijalal.github.io/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://madanijalal.github.io/blog/"},{"@type":"ListItem","position":3,"name":"Calculer sa marge avec le CUMP","item":"https://madanijalal.github.io/blog/calcul-marge-prix-de-vente-cump/"}]},{"@type":"BlogPosting","headline":"Calculer sa marge et fixer ses prix de vente avec le CUMP","datePublished":"2026-12-28","dateModified":"2026-12-28","inLanguage":"fr-MA","author":{"@type":"Person","name":"Jalal Madani","url":"https://madanijalal.github.io/"},"mainEntityOfPage":"https://madanijalal.github.io/blog/calcul-marge-prix-de-vente-cump/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment calculer le CUMP d'un article ?","acceptedAnswer":{"@type":"Answer","text":"Additionnez la valeur du stock existant et la valeur du nouvel achat, puis divisez par la quantité totale. Exemple : 100 unités à 40 DH plus 200 unités à 46 DH donnent 13 200 DH pour 300 unités, soit un CUMP de 44 DH."}},{"@type":"Question","name":"Quelle différence entre taux de marge et taux de marque ?","acceptedAnswer":{"@type":"Answer","text":"Le taux de marge compare la marge au coût d'achat (marge ÷ coût), le taux de marque compare la marge au prix de vente HT (marge ÷ prix de vente). Pour un article acheté 44 DH et vendu 55 DH HT, le taux de marge est de 25 % et le taux de marque de 20 %."}},{"@type":"Question","name":"FASTCOM calcule-t-il le CUMP automatiquement ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Dans FASTCOM, le stock est valorisé au CUMP : chaque achat enregistré met à jour le coût moyen de l'article. Le logiciel coûte 299 DH en licence à vie, avec un essai gratuit de 72 heures sur le Microsoft Store."}}]}]}
+</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="Jalal Madani — accueil"><span>Jalal Madani<small>Logiciels de gestion</small></span></a>
+  <ul>
+    <li><a href="/#logiciels">Logiciels</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/application-sur-mesure-maroc/">Sur mesure</a></li>
+    <li><a href="/ar/blog/hisab-hamish-ribh-cump/">العربية</a></li>
+    <li><a class="cta" href="https://wa.me/212716810358" target="_blank" rel="noopener">WhatsApp</a></li>
+  </ul>
+</div></nav>
+<main>
+<header>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap" style="max-width:860px">
+    <div class="crumbs"><a href="/">Accueil</a> › <a href="/blog/">Blog</a> › Calculer sa marge avec le CUMP</div>
+    <div style="height:26px"></div>
+    <div class="tag reveal">FASTCOM · 28 décembre 2026 · Jalal Madani</div>
+    <h1 class="reveal">Calculer sa marge et fixer ses prix de vente <span class="grad">avec le CUMP</span></h1>
+    <p class="lead reveal">Vous achetez le même article plusieurs fois dans l'année, mais jamais au même prix. Le fournisseur augmente, le transport change, une promotion passe… Résultat : beaucoup de commerçants fixent leur prix « au feeling » ou sur le dernier bon d'achat, et découvrent en fin d'année que la caisse ne suit pas. Le coût unitaire moyen pondéré (CUMP) règle ce problème. Voici comment le calculer, comment en déduire votre marge et votre prix de vente, et quelles erreurs éviter.</p>
+  </div>
+</header>
+<section><div class="wrap" style="max-width:860px">
+
+<h2>Le problème : un prix d'achat qui bouge tout le temps</h2>
+<p>Dans une quincaillerie, un dépôt de matériaux de construction, un magasin de pièces auto ou une alimentation générale, les prix d'achat changent souvent. Sur l'étagère, les unités achetées en janvier et celles achetées en mars se mélangent. Quand vous vendez une pièce, impossible de savoir si elle vous a coûté l'ancien prix ou le nouveau.</p>
+<p>Si vous calculez votre marge sur l'ancien prix, vous croyez gagner plus que la réalité. Si vous la calculez sur le dernier prix, vous risquez de vous croire moins rentable et d'augmenter vos prix sans raison, au risque de perdre des clients face au concurrent d'en face. Dans les deux cas, vos décisions reposent sur un chiffre faux.</p>
+
+<h2>Le CUMP en clair : la formule</h2>
+<p>Le CUMP est le coût moyen de toutes les unités en stock, pondéré par les quantités. On le recalcule à chaque nouvel achat :</p>
+<p><b>CUMP = (valeur du stock existant + valeur du nouvel achat) ÷ (quantité en stock + quantité achetée)</b></p>
+<p>La « valeur de l'achat » correspond au coût d'achat hors taxes : le prix fournisseur, auquel on ajoute les frais directement liés à l'achat (transport, par exemple) quand vous les connaissez. Les ventes, elles, ne changent pas le CUMP : elles font sortir des unités du stock à ce coût moyen.</p>
+
+<h2>Exemple chiffré pas à pas</h2>
+<p>Prenons un article fictif, un sac de colle carrelage, dans un dépôt de matériaux :</p>
+<div class="tablewrap"><table>
+<tr><th>Étape</th><th>Quantité</th><th>Coût unitaire HT</th><th>Valeur</th></tr>
+<tr><td>Stock de départ</td><td>100</td><td>40 DH</td><td>4 000 DH</td></tr>
+<tr><td>Nouvel achat</td><td>200</td><td>46 DH</td><td>9 200 DH</td></tr>
+<tr><td><b>Total après achat</b></td><td><b>300</b></td><td><b>CUMP = 44 DH</b></td><td><b>13 200 DH</b></td></tr>
+</table></div>
+<p>13 200 ÷ 300 = 44 DH. C'est ce coût de 44 DH qu'il faut utiliser pour calculer la marge, et non 40 DH (l'ancien prix) ni 46 DH (le dernier prix).</p>
+<p>Vous vendez le sac à 55 DH HT :</p>
+<ul>
+<li><b>Marge unitaire</b> = 55 − 44 = <b>11 DH</b></li>
+<li><b>Taux de marge</b> = 11 ÷ 44 = <b>25 %</b> (marge rapportée au coût)</li>
+<li><b>Taux de marque</b> = 11 ÷ 55 = <b>20 %</b> (marge rapportée au prix de vente)</li>
+</ul>
+<p>Avec l'ancien prix de 40 DH, vous auriez cru gagner 15 DH par sac. Sur 300 sacs, l'écart représente 1 200 DH de bénéfice imaginaire.</p>
+
+<div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9pg6q78jn7x8" target="_blank" rel="noopener">⬇️ Essai gratuit 72 h</a><a class="btn wa" href="https://wa.me/212716810358?text=Bonjour%2C%20je%20veux%20une%20d%C3%A9mo%20de%20FASTCOM" target="_blank" rel="noopener">💬 Poser une question sur WhatsApp</a></div>
+
+<h2>Fixer son prix de vente à partir du CUMP</h2>
+<p>Une fois le coût moyen connu, deux méthodes permettent de fixer un prix, selon l'objectif que vous vous donnez :</p>
+<ul>
+<li><b>Vous visez un taux de marge</b> (par rapport au coût) : prix de vente HT = CUMP × (1 + taux de marge). Pour 30 % : 44 × 1,30 = <b>57,20 DH HT</b>.</li>
+<li><b>Vous visez un taux de marque</b> (par rapport au prix de vente) : prix de vente HT = CUMP ÷ (1 − taux de marque). Pour 25 % : 44 ÷ 0,75 = <b>58,67 DH HT</b>.</li>
+</ul>
+<p>Ce n'est qu'ensuite qu'on ajoute la TVA pour obtenir le prix TTC affiché. Avec un article soumis au taux de 20 %, 57,20 DH HT donnent 57,20 × 1,20 = <b>68,64 DH TTC</b>, que vous arrondirez sans doute à un prix rond. Le taux de TVA dépend du produit : vérifiez celui qui s'applique à chacun de vos articles.</p>
+
+<h2>Les 6 erreurs qui faussent votre marge</h2>
+<ol>
+<li><b>Calculer sur le dernier prix d'achat</b> au lieu du coût moyen : la marge paraît plus faible (ou plus forte) qu'elle ne l'est.</li>
+<li><b>Mélanger HT et TTC</b> : la TVA collectée n'est pas à vous, elle ne doit jamais entrer dans le calcul de la marge.</li>
+<li><b>Confondre taux de marge et taux de marque</b> : 25 % de marge ne veut pas dire 25 % du prix de vente.</li>
+<li><b>Oublier les frais d'achat</b> : un transport payé à part augmente votre coût réel.</li>
+<li><b>Ne pas suivre les remises</b> : une remise de 10 % au comptoir peut avaler la moitié d'une marge de 20 %.</li>
+<li><b>Ne jamais revoir ses prix</b> : quand le CUMP monte après plusieurs achats plus chers, un prix de vente figé grignote votre bénéfice sans que vous le voyiez.</li>
+</ol>
+
+<h2>Pourquoi le faire à la main ne tient pas</h2>
+<p>Pour un article, le calcul tient sur une feuille. Pour une quincaillerie avec plusieurs centaines de références et des achats chaque semaine, c'est impossible à suivre sur un cahier ou dans un fichier Excel : il faudrait recalculer le coût moyen à chaque bon de réception, sans erreur de saisie. C'est exactement le genre de travail qu'un logiciel de gestion commerciale doit faire à votre place. Si vous hésitez encore, lisez notre comparatif <a href="/blog/excel-ou-logiciel-gestion-commerciale/">Excel ou logiciel de gestion commerciale</a>.</p>
+
+<h2>FASTCOM : le CUMP calculé à chaque achat</h2>
+<p><a href="/logiciel-gestion-commerciale-maroc/">FASTCOM</a>, le logiciel de gestion commerciale utilisé par plus de 500 clients au Maroc, valorise votre stock au CUMP. Concrètement :</p>
+<ul>
+<li>vous enregistrez vos achats fournisseurs, et le coût moyen de chaque article se met à jour ;</li>
+<li>vos devis, bons de livraison, factures et avoirs font sortir le stock, sans ressaisie ;</li>
+<li>vous suivez le crédit de vos clients et vos dépenses ;</li>
+<li>le tableau de bord vous donne une vue d'ensemble de votre activité.</li>
+</ul>
+<p>FASTCOM fonctionne sans internet, en version locale, réseau ou web, avec synchronisation cloud et consultation des factures depuis le téléphone. Son prix : <b>299 DH en paiement unique</b>, licence à vie, sans abonnement. Testez-le avec vos propres articles pendant 72 heures avant de décider.</p>
+<div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9pg6q78jn7x8" target="_blank" rel="noopener">⬇️ Essai gratuit 72 h</a><a class="btn wa" href="https://wa.me/212716810358?text=Bonjour%2C%20je%20veux%20une%20d%C3%A9mo%20de%20FASTCOM" target="_blank" rel="noopener">💬 Demander une démo sur WhatsApp</a></div>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Comment calculer le CUMP d'un article ?</summary><p>Additionnez la valeur du stock existant et la valeur du nouvel achat, puis divisez par la quantité totale. Exemple : 100 unités à 40 DH plus 200 unités à 46 DH donnent 13 200 DH pour 300 unités, soit un CUMP de 44 DH.</p></details>
+<details><summary>Quelle différence entre taux de marge et taux de marque ?</summary><p>Le taux de marge compare la marge au coût d'achat (marge ÷ coût), le taux de marque compare la marge au prix de vente HT (marge ÷ prix de vente). Pour un article acheté 44 DH et vendu 55 DH HT, le taux de marge est de 25 % et le taux de marque de 20 %.</p></details>
+<details><summary>FASTCOM calcule-t-il le CUMP automatiquement ?</summary><p>Oui. Dans FASTCOM, le stock est valorisé au CUMP : chaque achat enregistré met à jour le coût moyen de l'article. Le logiciel coûte 299 DH en licence à vie, avec un essai gratuit de 72 heures sur le Microsoft Store.</p></details>
+
+<div style="height:30px"></div>
+<h3>Voir aussi</h3>
+<div class="related"><a href="/blog/">Tous les articles</a><a href="/blog/gestion-de-stock-maroc/">Gestion de stock : 7 erreurs à éviter</a><a href="/blog/suivi-credit-client-relance-impayes/">Suivre le crédit client</a><a href="/blog/logiciel-facturation-gratuit-ou-payant-maroc/">Logiciel de facturation gratuit ou payant</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 <a href="/">Jalal Madani</a> · Logiciels de gestion pour entreprises marocaines · Meknès, Maroc</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});})();
+</script>
+</body>
+</html>
