@@ -31,7 +31,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Logiciel de facturation gratuit ou payant au Maroc : ce qu'il faut vérifier avant de choisir → lien FASTCOM → /blog/logiciel-facturation-gratuit-ou-payant-maroc/ + /ar/blog/barnamaj-fawatir-majjani-maghrib/
 - [x] Imprimer des chèques en arabe au Maroc : ce qu'il faut savoir → lien FASTCHEQUE → /blog/imprimer-cheque-arabe-maroc/ + /ar/blog/tibaat-shik-bil-arabiya/
 - [x] Calculer sa marge et fixer ses prix de vente avec le CUMP → lien FASTCOM → /blog/calcul-marge-prix-de-vente-cump/ + /ar/blog/hisab-hamish-ribh-cump/
-- [ ] Gérer un portefeuille d'effets : chèques et LCN reçus, remise à l'encaissement → lien FASTCHEQUE
+- [x] Gérer un portefeuille d'effets : chèques et LCN reçus, remise à l'encaissement → lien FASTCHEQUE → /blog/portefeuille-effets-cheques-lcn-encaissement/ + /ar/blog/mahfazat-shikat-kambiyalat/
 - [ ] Inventaire de fin d'année : méthode pas à pas pour une PME → lien FASTCOM
 - [ ] Logiciel d'impression de chèques au Maroc : les critères pour bien choisir → lien FASTCHEQUE
 - [ ] Bon de commande fournisseur et réception : maîtriser ses achats → lien FASTCOM
