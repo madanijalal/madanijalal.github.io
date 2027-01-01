@@ -34,7 +34,7 @@ Quand il reste moins de 5 sujets non cochés, en ajouter 10 nouveaux en gardant 
 - [x] Gérer un portefeuille d'effets : chèques et LCN reçus, remise à l'encaissement → lien FASTCHEQUE → /blog/portefeuille-effets-cheques-lcn-encaissement/ + /ar/blog/mahfazat-shikat-kambiyalat/
 - [x] Inventaire de fin d'année : méthode pas à pas pour une PME → lien FASTCOM → /blog/inventaire-fin-annee-pme-maroc/ + /ar/blog/jard-akhir-sana-maghrib/
 - [x] Logiciel d'impression de chèques au Maroc : les critères pour bien choisir → lien FASTCHEQUE → /blog/logiciel-impression-cheque-criteres-choix/ + /ar/blog/ikhtiyar-barnamaj-tibaat-shikat/
-- [ ] Bon de commande fournisseur et réception : maîtriser ses achats → lien FASTCOM
+- [x] Bon de commande fournisseur et réception : maîtriser ses achats → lien FASTCOM → /blog/bon-de-commande-fournisseur-reception-achats/ + /ar/blog/talab-shira-mowarrid-istilam/
 - [ ] Suivre les échéances des chèques et LCN émis pour éviter les rejets → lien FASTCHEQUE
 - [ ] Logiciel de gestion commerciale pour quincaillerie et droguerie au Maroc → lien FASTCOM
 - [ ] Montant en lettres en arabe et en français : éviter les erreurs sur les chèques → lien FASTCHEQUE
